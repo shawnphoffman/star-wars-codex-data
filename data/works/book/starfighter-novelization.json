@@ -1,0 +1,46 @@
+{
+  "bookType": "adultNovel",
+  "canonStatus": "canon",
+  "creators": [
+    {
+      "name": "Delilah S. Dawson",
+      "role": "author",
+      "slug": "delilah-s-dawson"
+    }
+  ],
+  "displayTitle": "Starfighter Novelization",
+  "editionIds": [
+    {
+      "type": "asin",
+      "value": "B0HMK5W614"
+    },
+    {
+      "type": "isbn13",
+      "value": "9798217482214"
+    }
+  ],
+  "editions": [
+    {
+      "asin": "B0HMK5W614",
+      "extent": 272,
+      "imprint": "Random House Worlds",
+      "isPrimary": true,
+      "isbn13": "9798217482214",
+      "kind": "print",
+      "onsale": "2027-06-22T00:00:00.000Z"
+    }
+  ],
+  "era": "riseOfTheFirstOrder",
+  "format": "book",
+  "inUniverseDate": {
+    "startYear": 40
+  },
+  "periodical": {
+    "publicationKind": "comic"
+  },
+  "releaseDate": "2027-06-22T00:00:00.000Z",
+  "releaseDisplayState": "upcoming",
+  "slug": "starfighter-novelization",
+  "synopsis": "Make the jump to hyperspace with the official novelization of Star Wars: Starfighter , including expanded scenes and additional content not seen in theaters!",
+  "title": "Star Wars: Starfighter Novelization"
+}
