@@ -5645,6 +5645,28 @@
   },
   {
     "canonStatus": "canon",
+    "creators": [
+      {
+        "name": "Dave Filoni",
+        "role": "writer",
+        "slug": "dave-filoni"
+      },
+      {
+        "name": "Rodney Barnes",
+        "role": "writer",
+        "slug": "rodney-barnes"
+      },
+      {
+        "name": "Andrea Di Vito",
+        "role": "artist",
+        "slug": "andrea-di-vito"
+      },
+      {
+        "name": "Phil Noto",
+        "role": "coverArtist",
+        "slug": "phil-noto"
+      }
+    ],
     "displayTitle": "Ahsoka: Escape from Thrawn #1",
     "era": "newRepublic",
     "format": "periodicalIssue",
@@ -189238,7 +189260,7 @@
       "movieType": "theatrical",
       "runtimeMinutes": 125
     },
-    "releaseDate": "2027-05-26T00:00:00.000Z",
+    "releaseDate": "2027-05-28T00:00:00.000Z",
     "releaseDisplayState": "upcoming",
     "releaseStatus": "announced",
     "slug": "starfighter",
