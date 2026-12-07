@@ -26,11 +26,14 @@
       "kind": "print"
     }
   ],
+  "era": "fallOfTheJedi",
   "format": "book",
   "relatedWorkSlugs": [
     "hyperspace-stories-mace"
   ],
-  "releaseDisplayState": "announced",
+  "releaseDisplayState": "cancelled",
+  "releaseStatus": "cancelled",
   "slug": "hyperspace-stories-obi-wan",
+  "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Obi-Wan Kenobi, written by Cecil Castellucci and illustrated by Lucas Marangon. Announced at New York Comic Con 2023 for summer 2024, it was cancelled in 2026 when Dark Horse's Star Wars license ended.",
   "title": "Hyperspace Stories: Obi-Wan"
 }

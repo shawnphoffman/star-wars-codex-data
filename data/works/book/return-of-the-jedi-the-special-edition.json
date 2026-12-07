@@ -1,11 +1,28 @@
 {
-  "bookType": "graphicNovel",
+  "bookType": "referenceBook",
   "canonStatus": "canon",
   "displayTitle": "Return of the Jedi: The Special Edition",
-  "era": "ageOfRebellion",
+  "editionIds": [
+    {
+      "type": "isbn13",
+      "value": "9781787740792"
+    }
+  ],
+  "editions": [
+    {
+      "extent": 128,
+      "imprint": "Titan Comics",
+      "isPrimary": true,
+      "isbn13": "9781787740792",
+      "kind": "print",
+      "onsale": "2024-05-07T00:00:00.000Z"
+    }
+  ],
   "format": "book",
-  "releaseDisplayState": "announced",
+  "releaseDate": "2024-05-07T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
   "slug": "return-of-the-jedi-the-special-edition",
-  "synopsis": "The trilogy aimed to renew the movies in the minds of both the older and the younger audience, and to prepare the way for the upcoming release of Star Wars: Episode I The Phantom Menace.",
+  "synopsis": "A 128-page hardcover from Titan celebrating the 40th anniversary of *Return of the Jedi*, with behind-the-scenes features on the writing of the film, Jabba's palace and the Battle of Endor, illustrated with photography and concept art.",
   "title": "Return of the Jedi: The Special Edition"
 }

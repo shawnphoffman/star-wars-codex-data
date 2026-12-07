@@ -11323,11 +11323,17 @@
   },
   {
     "bookType": "childrensBook",
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Battle of the Bounty Hunters Pop-Up Book",
     "format": "book",
-    "releaseDisplayState": "announced",
+    "inUniverseDate": {
+      "startYear": 3
+    },
+    "legendsEra": "legendsRebellion",
+    "releaseDate": "1996-07-01T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "battle-of-the-bounty-hunters-pop-up-book",
+    "synopsis": "A pop-up comic book set between *The Empire Strikes Back* and *Return of the Jedi*, part of the *Shadows of the Empire* storyline. Boba Fett is hauling the frozen Han Solo to Jabba, but he is not the only hunter after the bounty.",
     "title": "Battle of the Bounty Hunters Pop-Up Book"
   },
   {
@@ -28630,7 +28636,6 @@
     "title": "Dark Droids: D-Squad #4"
   },
   {
-    "bookType": "other",
     "canonStatus": "non-canon",
     "displayTitle": "Dark Empire",
     "editionIds": [
@@ -28654,7 +28659,7 @@
         "onsale": "2005-01-01T12:00:00.000Z"
       }
     ],
-    "format": "book",
+    "format": "audioDrama",
     "inUniverseDate": {
       "endYear": 11,
       "startYear": 10
@@ -28664,6 +28669,7 @@
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "dark-empire",
+    "synopsis": "A full-cast audio adaptation of Dark Horse Comics' *Dark Empire*, adapted by John Whitman from Tom Veitch's story, with music from John Williams' score. Six years after *Return of the Jedi*, a cloned Emperor returns to lead the Empire against the New Republic, and Luke Skywalker is drawn toward the dark side.",
     "title": "Dark Empire"
   },
   {
@@ -58730,19 +58736,6 @@
     "title": "Episode I: The Phantom Menace #4"
   },
   {
-    "bookType": "childrensBook",
-    "canonStatus": "canon",
-    "displayTitle": "Episode I: The Phantom Menace Adventures",
-    "era": "fallOfTheJedi",
-    "format": "book",
-    "releaseDate": "2000-01-01T00:00:00.000Z",
-    "releaseDisplayState": "released",
-    "releaseStatus": "released",
-    "slug": "episode-i-the-phantom-menace-adventures",
-    "synopsis": "Star Wars: Episode I Adventures is a trade paperback collection of the five Star Wars: Episode I The Phantom Menace one-shot comic stories published by Dark Horse Comics. It was released in March 2000.",
-    "title": "Episode I: The Phantom Menace Adventures"
-  },
-  {
     "canonStatus": "non-canon",
     "creators": [
       {
@@ -74114,12 +74107,15 @@
         "kind": "print"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-darth-vader",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Darth Vader. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Darth Vader"
   },
   {
@@ -74200,12 +74196,15 @@
         "kind": "print"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-kylo-ren",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Kylo Ren. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Kylo Ren"
   },
   {
@@ -74219,12 +74218,15 @@
         "kind": "print"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-luke-skywalker",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Luke Skywalker. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Luke Skywalker"
   },
   {
@@ -74274,6 +74276,7 @@
         "onsale": "2026-10-20T00:00:00.000Z"
       }
     ],
+    "era": "fallOfTheJedi",
     "format": "book",
     "inUniverseDate": {
       "startYear": -48
@@ -74289,8 +74292,8 @@
       "hyperspace-stories-rey"
     ],
     "releaseDate": "2026-10-20T00:00:00.000Z",
-    "releaseDisplayState": "released",
-    "releaseStatus": "released",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-mace",
     "synopsis": "The intrepid Jedi Master Mace Windu seeks to rescue a kidnapped king before the kingdom is engulfed by civil war! After young Mace Windu bungles a sensitive assignment, his superiors task him with protecting an alien king. Windu isn't thrilled, but when the monarch is kidnapped in a daring heist, the Jedi Master finds himself at the center of an exciting conspiracy surrounded by scheming politicians and ruthless rebels. Danger lurks around every corner as Windu seeks to unravel the kidnapping plot before the planet is engulfed by civil war. Who knew diplomacy could be so much fun? Join New York Times bestselling author Justina Ireland, one of the original story architects of the Star Wars High Republic initiative, for this quintessential standalone tale of one of the galaxy's most powerful Jedi Masters! Featuring cover art by award-winning artist Michael Cho!",
     "title": "Hyperspace Stories: Mace"
@@ -74323,12 +74326,15 @@
         "kind": "print"
       }
     ],
+    "era": "fallOfTheJedi",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-obi-wan",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Obi-Wan Kenobi, written by Cecil Castellucci and illustrated by Lucas Marangon. Announced at New York Comic Con 2023 for summer 2024, it was cancelled in 2026 when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Obi-Wan"
   },
   {
@@ -74342,12 +74348,15 @@
         "kind": "print"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-princess-leia",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Princess Leia. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Princess Leia"
   },
   {
@@ -74435,12 +74444,15 @@
         "kind": "print"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "relatedWorkSlugs": [
       "hyperspace-stories-mace"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "hyperspace-stories-rey",
+    "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Rey. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
     "title": "Hyperspace Stories: Rey"
   },
   {
@@ -127567,14 +127579,31 @@
     "title": "Return of the Jedi: The Rebellion #1"
   },
   {
-    "bookType": "graphicNovel",
+    "bookType": "referenceBook",
     "canonStatus": "canon",
     "displayTitle": "Return of the Jedi: The Special Edition",
-    "era": "ageOfRebellion",
+    "editionIds": [
+      {
+        "type": "isbn13",
+        "value": "9781787740792"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 128,
+        "imprint": "Titan Comics",
+        "isPrimary": true,
+        "isbn13": "9781787740792",
+        "kind": "print",
+        "onsale": "2024-05-07T00:00:00.000Z"
+      }
+    ],
     "format": "book",
-    "releaseDisplayState": "announced",
+    "releaseDate": "2024-05-07T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "return-of-the-jedi-the-special-edition",
-    "synopsis": "The trilogy aimed to renew the movies in the minds of both the older and the younger audience, and to prepare the way for the upcoming release of Star Wars: Episode I The Phantom Menace.",
+    "synopsis": "A 128-page hardcover from Titan celebrating the 40th anniversary of *Return of the Jedi*, with behind-the-scenes features on the writing of the film, Jabba's palace and the Battle of Endor, illustrated with photography and concept art.",
     "title": "Return of the Jedi: The Special Edition"
   },
   {
@@ -210460,17 +210489,6 @@
     "title": "The Clone Wars Ultimate Sticker Book"
   },
   {
-    "bookType": "graphicNovel",
-    "canonStatus": "canon",
-    "displayTitle": "The Clone Wars Vol. 1 - Slaves of the Republic",
-    "era": "fallOfTheJedi",
-    "format": "book",
-    "releaseDisplayState": "announced",
-    "slug": "the-clone-wars-vol-1-slaves-of-the-republic",
-    "synopsis": "Star Wars: The Clone Wars: Slaves of the Republic was the first story arc of the comic series Star Wars: The Clone Wars. The story was written by Henry Gilroy, the head writer for the first season of the television show. The arc ran for six issues from September 10, 2008 to May 13, 2009.",
-    "title": "The Clone Wars Vol. 1 - Slaves of the Republic"
-  },
-  {
     "bookType": "juniorReader",
     "canonStatus": "non-canon",
     "creators": [
@@ -212248,6 +212266,22 @@
     "bookType": "referenceBook",
     "canonStatus": "canon",
     "displayTitle": "The Empire Strikes Back: The Special Edition",
+    "editionIds": [
+      {
+        "type": "isbn13",
+        "value": "9781787734234"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 144,
+        "imprint": "Titan Comics",
+        "isPrimary": true,
+        "isbn13": "9781787734234",
+        "kind": "print",
+        "onsale": "2021-06-01T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "releaseDate": "2021-06-01T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -214680,11 +214714,14 @@
   },
   {
     "bookType": "graphicNovel",
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "The Force Unleashed Volume 2",
-    "era": "ageOfRebellion",
     "format": "book",
-    "releaseDate": "2010-01-01T00:00:00.000Z",
+    "inUniverseDate": {
+      "startYear": -1
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "releaseDate": "2010-09-29T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-force-unleashed-volume-2",

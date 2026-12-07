@@ -9,11 +9,14 @@
       "kind": "print"
     }
   ],
+  "era": "ageOfRebellion",
   "format": "book",
   "relatedWorkSlugs": [
     "hyperspace-stories-mace"
   ],
-  "releaseDisplayState": "announced",
+  "releaseDisplayState": "cancelled",
+  "releaseStatus": "cancelled",
   "slug": "hyperspace-stories-darth-vader",
+  "synopsis": "A planned all-ages *Hyperspace Stories* graphic novel from Dark Horse Comics starring Darth Vader. It was cancelled in 2026, along with the rest of the line, when Dark Horse's Star Wars license ended.",
   "title": "Hyperspace Stories: Darth Vader"
 }

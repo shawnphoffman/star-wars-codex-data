@@ -1,5 +1,4 @@
 {
-  "bookType": "other",
   "canonStatus": "non-canon",
   "displayTitle": "Dark Empire",
   "editionIds": [
@@ -23,7 +22,7 @@
       "onsale": "2005-01-01T12:00:00.000Z"
     }
   ],
-  "format": "book",
+  "format": "audioDrama",
   "inUniverseDate": {
     "endYear": 11,
     "startYear": 10
@@ -33,5 +32,6 @@
   "releaseDisplayState": "released",
   "releaseStatus": "released",
   "slug": "dark-empire",
+  "synopsis": "A full-cast audio adaptation of Dark Horse Comics' *Dark Empire*, adapted by John Whitman from Tom Veitch's story, with music from John Williams' score. Six years after *Return of the Jedi*, a cloned Emperor returns to lead the Empire against the New Republic, and Luke Skywalker is drawn toward the dark side.",
   "title": "Dark Empire"
 }
