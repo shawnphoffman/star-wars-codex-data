@@ -11331,7 +11331,8 @@
     },
     "legendsEra": "legendsRebellion",
     "releaseDate": "1996-07-01T00:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "battle-of-the-bounty-hunters-pop-up-book",
     "synopsis": "A pop-up comic book set between *The Empire Strikes Back* and *Return of the Jedi*, part of the *Shadows of the Empire* storyline. Boba Fett is hauling the frozen Han Solo to Jabba, but he is not the only hunter after the bounty.",
     "title": "Battle of the Bounty Hunters Pop-Up Book"
@@ -21858,9 +21859,10 @@
     "title": "Classic Star Wars #20: The Final Trap"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Classic Star Wars: A Long Time Ago",
     "format": "periodical",
+    "legendsEra": "legendsRebellion",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -113635,9 +113637,10 @@
     "title": "Purge: The Tyrant's Fist, Part 2"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Purge: The Tyrant's Fist (2012)",
     "format": "periodical",
+    "legendsEra": "legendsRiseOfTheEmpire",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -127584,6 +127587,10 @@
     "displayTitle": "Return of the Jedi: The Special Edition",
     "editionIds": [
       {
+        "type": "isbn10",
+        "value": "178774079X"
+      },
+      {
         "type": "isbn13",
         "value": "9781787740792"
       }
@@ -127593,6 +127600,7 @@
         "extent": 128,
         "imprint": "Titan Comics",
         "isPrimary": true,
+        "isbn10": "178774079X",
         "isbn13": "9781787740792",
         "kind": "print",
         "onsale": "2024-05-07T00:00:00.000Z"
@@ -132943,9 +132951,10 @@
     "title": "Senate Perspective"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Sergio Aragones Stomps Star Wars",
     "format": "periodical",
+    "legendsEra": "legendsInfinities",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -161809,7 +161818,7 @@
     "title": "Star Wars: Colouring Book (Prequels)"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Comic (2013)",
     "format": "periodical",
     "periodical": {
@@ -175350,7 +175359,7 @@
     "title": "Star Wars Journeys: The Phantom Menace"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Kids (1999)",
     "format": "periodical",
     "periodical": {
@@ -175756,9 +175765,10 @@
     "title": "Star Wars Manga: Silver"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Star Wars (Marvel UK)",
     "format": "periodical",
+    "legendsEra": "legendsRebellion",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -183577,9 +183587,10 @@
     "title": "Star Wars: The Clone Wars"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "The Clone Wars Comic",
     "format": "periodical",
+    "legendsEra": "legendsRiseOfTheEmpire",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -190726,9 +190737,10 @@
     "title": "Tag and Bink are Dead #2"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Tag & Bink II",
     "format": "periodical",
+    "legendsEra": "legendsInfinities",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -210577,9 +210589,10 @@
     "title": "The Clone Wars: Watch Out for Jabba the Hutt!"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "The Clone Wars (webcomics)",
     "format": "periodical",
+    "legendsEra": "legendsRiseOfTheEmpire",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -212268,6 +212281,10 @@
     "displayTitle": "The Empire Strikes Back: The Special Edition",
     "editionIds": [
       {
+        "type": "isbn10",
+        "value": "1787734234"
+      },
+      {
         "type": "isbn13",
         "value": "9781787734234"
       }
@@ -212277,6 +212294,7 @@
         "extent": 144,
         "imprint": "Titan Comics",
         "isPrimary": true,
+        "isbn10": "1787734234",
         "isbn13": "9781787734234",
         "kind": "print",
         "onsale": "2021-06-01T00:00:00.000Z"

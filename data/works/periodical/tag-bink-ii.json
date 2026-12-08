@@ -1,7 +1,8 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "displayTitle": "Tag & Bink II",
   "format": "periodical",
+  "legendsEra": "legendsInfinities",
   "periodical": {
     "publicationKind": "comic"
   },

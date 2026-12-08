@@ -4,6 +4,10 @@
   "displayTitle": "The Empire Strikes Back: The Special Edition",
   "editionIds": [
     {
+      "type": "isbn10",
+      "value": "1787734234"
+    },
+    {
       "type": "isbn13",
       "value": "9781787734234"
     }
@@ -13,6 +17,7 @@
       "extent": 144,
       "imprint": "Titan Comics",
       "isPrimary": true,
+      "isbn10": "1787734234",
       "isbn13": "9781787734234",
       "kind": "print",
       "onsale": "2021-06-01T00:00:00.000Z"

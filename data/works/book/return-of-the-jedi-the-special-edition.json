@@ -4,6 +4,10 @@
   "displayTitle": "Return of the Jedi: The Special Edition",
   "editionIds": [
     {
+      "type": "isbn10",
+      "value": "178774079X"
+    },
+    {
       "type": "isbn13",
       "value": "9781787740792"
     }
@@ -13,6 +17,7 @@
       "extent": 128,
       "imprint": "Titan Comics",
       "isPrimary": true,
+      "isbn10": "178774079X",
       "isbn13": "9781787740792",
       "kind": "print",
       "onsale": "2024-05-07T00:00:00.000Z"
