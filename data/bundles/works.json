@@ -5683,6 +5683,45 @@
     "title": "Ahsoka: Escape from Thrawn #1"
   },
   {
+    "canonStatus": "canon",
+    "creators": [
+      {
+        "name": "Dave Filoni",
+        "role": "writer",
+        "slug": "dave-filoni"
+      },
+      {
+        "name": "Rodney Barnes",
+        "role": "writer",
+        "slug": "rodney-barnes"
+      },
+      {
+        "name": "Andrea Di Vito",
+        "role": "artist",
+        "slug": "andrea-di-vito"
+      },
+      {
+        "name": "Phil Noto",
+        "role": "coverArtist",
+        "slug": "phil-noto"
+      }
+    ],
+    "displayTitle": "Ahsoka: Escape from Thrawn #2",
+    "era": "newRepublic",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": 9
+    },
+    "periodical": {
+      "publicationKind": "comic"
+    },
+    "releaseDate": "2027-02-24T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
+    "slug": "ahsoka-escape-from-thrawn-2",
+    "synopsis": "AN ALL-NEW ADVENTURE BASED ON A STORY BY SERIES CREATOR DAVE FILONI! THE ALL-NEW ADVENTURE FROM SERIES CREATOR DAVE FILONI CONTINUES! Trapped aboard GRAND ADMIRAL THRAWN'S flagship, the CHIMAERA, EZRA BRIDGER is hunted by NIGHT TROOPERS, shadow demons and the mysterious GREAT MOTHERS! Infected by deadly dark magic, can Ezra survive long enough to uncover the sinister cargo Thrawn is determined to protect? Guest-starring THRAWN and CAPTAIN ENOCH as a desperate Ezra makes a final gamble that could stop the enemy's return…or seal his fate forever!",
+    "title": "Ahsoka: Escape from Thrawn #2"
+  },
+  {
     "bookType": "other",
     "canonStatus": "canon",
     "creators": [
@@ -154720,7 +154759,8 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2027-04-27T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "star-wars-a-new-hope-triple-take",
     "synopsis": "A graphic-novel retelling of A New Hope from three perspectives - Leia, Han, and Luke - marking the saga’s 50th anniversary.",
     "title": "Star Wars: A New Hope - Triple Take"
@@ -189147,6 +189187,19 @@
   },
   {
     "canonStatus": "non-canon",
+    "displayTitle": "Star Wars/Marvel: Hope Assembles #2",
+    "format": "periodicalIssue",
+    "periodical": {
+      "publicationKind": "comic"
+    },
+    "releaseDate": "2027-02-17T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
+    "slug": "star-warsmarvel-hope-assembles-02",
+    "synopsis": "Star Wars/Marvel: Hope Assembles #21 is the second issue in the Marvel/Star Wars crossover comic series Star Wars/Marvel: Hope Assembles AVENGERS VS. DARTH VADER! As the AVENGERS battle DARTH VADER and the EMPIRE, REED RICHARDS and the FANTASTIC FOUR race to uncover the secret behind the STAR WARS' arrival in the MARVEL UNIVERSE! Can SPIDER-MAN, MS. MARVEL and LUKE SKYWALKER find HAN SOLO before the galaxy changes forever? The second chapter of the unprecedented crossover of the century continues!",
+    "title": "Star Wars/Marvel: Hope Assembles #2"
+  },
+  {
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Doug Petrie",
@@ -201123,6 +201176,9 @@
     "displayTitle": "The Book of Boba Fett",
     "era": "newRepublic",
     "format": "periodical",
+    "inUniverseDate": {
+      "startYear": 9
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -231293,6 +231349,35 @@
     "slug": "the-mandalorian-and-grogu-danger-in-the-dar",
     "synopsis": "The Mandalorian and Grogu: Danger in the Dark is a graphic novel that serves as a prequel to the 2026 film Star Wars: The Mandalorian and Grogu. A hidden danger looms deep beneath the surface of Nevarro and it's up to the Mandalorian and Grogu to stop it! Joined by a courageous crew of Anzellan friends, Din Djarin and his foundling venture into the lava tubes underneath the city to defuse a crashed pirate ship, facing creepy creatures and perilous obstacles along the way. But with the planet's safety on the line, can Grogu learn to listen to Mando's guidance? And can Mando balance teaching Grogu with letting the little guys lead? Don't miss this high-energy story full of humor and heart!",
     "title": "The Mandalorian and Grogu: Danger in the Dark"
+  },
+  {
+    "canonStatus": "canon",
+    "creators": [
+      {
+        "name": "Delilah S. Dawson",
+        "role": "writer",
+        "slug": "delilah-s-dawson"
+      },
+      {
+        "name": "Soo Lee",
+        "role": "coverArtist",
+        "slug": "soo-lee"
+      }
+    ],
+    "displayTitle": "The Mandalorian and Grogu: Nightmare on Nevarro",
+    "era": "newRepublic",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": 14
+    },
+    "periodical": {
+      "publicationKind": "comic"
+    },
+    "releaseDate": "2026-10-21T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
+    "slug": "the-mandalorian-and-grogu-nightmare-on-nevarro",
+    "synopsis": "Sinister creatures with glowing red eyes are terrorizing the people of Nevarro, and it's up to the Mandalorian Din Djarin and his foundling Grogu to put an end to the haunting! Once again, the pair venture into the belly of Nevarro's magma-filled lava tubes to uncover the truth. Between menacing cave creatures, a deranged mining droid, and the red-eyed flying specters, surviving the darkness may be the greatest challenge of all. It's a spooky Star Wars adventure where not everything is as it seems!",
+    "title": "The Mandalorian and Grogu: Nightmare on Nevarro"
   },
   {
     "bookType": "other",

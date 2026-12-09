@@ -15,6 +15,9 @@
   "displayTitle": "The Book of Boba Fett",
   "era": "newRepublic",
   "format": "periodical",
+  "inUniverseDate": {
+    "startYear": 9
+  },
   "periodical": {
     "publicationKind": "comic"
   },
