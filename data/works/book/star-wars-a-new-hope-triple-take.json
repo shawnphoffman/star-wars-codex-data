@@ -1,10 +1,11 @@
 {
+  "bookType": "graphicNovel",
   "canonStatus": "canon",
   "displayTitle": "A New Hope - Triple Take",
   "era": "ageOfRebellion",
-  "format": "periodicalIssue",
-  "periodical": {
-    "publicationKind": "comic"
+  "format": "book",
+  "inUniverseDate": {
+    "startYear": 0
   },
   "releaseDate": "2027-04-27T00:00:00.000Z",
   "releaseDisplayState": "upcoming",
