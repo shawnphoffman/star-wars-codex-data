@@ -61284,6 +61284,27 @@
       }
     ],
     "displayTitle": "Exile",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345477537"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345477538"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 337,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345477537",
+        "isbn13": "9780345477538",
+        "kind": "print",
+        "onsale": "2007-02-27T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 40
@@ -196851,6 +196872,27 @@
       }
     ],
     "displayTitle": "Tempest",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345477529"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345477521"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 392,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345477529",
+        "isbn13": "9780345477521",
+        "kind": "print",
+        "onsale": "2006-11-28T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 40
