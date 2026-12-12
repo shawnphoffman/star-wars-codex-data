@@ -1987,6 +1987,27 @@
       }
     ],
     "displayTitle": "Abyss",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345509188"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345509185"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 332,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345509188",
+        "isbn13": "9780345509185",
+        "kind": "print",
+        "onsale": "2009-08-18T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 43
@@ -76793,6 +76814,27 @@
       }
     ],
     "displayTitle": "Inferno",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345477553"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345477552"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 312,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345477553",
+        "isbn13": "9780345477552",
+        "kind": "print",
+        "onsale": "2007-08-28T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 40
@@ -108957,6 +108999,27 @@
       }
     ],
     "displayTitle": "Omen",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345509129"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345509123"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 272,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345509129",
+        "isbn13": "9780345509123",
+        "kind": "print",
+        "onsale": "2009-06-23T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 43
@@ -109441,6 +109504,27 @@
       }
     ],
     "displayTitle": "Outcast",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "0345509064"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345509062"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 318,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "0345509064",
+        "isbn13": "9780345509062",
+        "kind": "print",
+        "onsale": "2009-03-24T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 43
@@ -127959,7 +128043,7 @@
     "title": "Star Wars Adventures: Return to Vader's Castle #5"
   },
   {
-    "bookType": "shortStory",
+    "bookType": "adultNovel",
     "canonStatus": "non-canon",
     "creators": [
       {
@@ -127969,7 +128053,28 @@
       }
     ],
     "displayTitle": "Revelation",
-    "format": "shortStory",
+    "editionIds": [
+      {
+        "type": "isbn10",
+        "value": "034547757X"
+      },
+      {
+        "type": "isbn13",
+        "value": "9780345477576"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 448,
+        "imprint": "Del Rey",
+        "isPrimary": true,
+        "isbn10": "034547757X",
+        "isbn13": "9780345477576",
+        "kind": "print",
+        "onsale": "2008-02-26T00:00:00.000Z"
+      }
+    ],
+    "format": "book",
     "inUniverseDate": {
       "startYear": 41
     },

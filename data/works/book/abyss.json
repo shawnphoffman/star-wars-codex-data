@@ -9,6 +9,27 @@
     }
   ],
   "displayTitle": "Abyss",
+  "editionIds": [
+    {
+      "type": "isbn10",
+      "value": "0345509188"
+    },
+    {
+      "type": "isbn13",
+      "value": "9780345509185"
+    }
+  ],
+  "editions": [
+    {
+      "extent": 332,
+      "imprint": "Del Rey",
+      "isPrimary": true,
+      "isbn10": "0345509188",
+      "isbn13": "9780345509185",
+      "kind": "print",
+      "onsale": "2009-08-18T00:00:00.000Z"
+    }
+  ],
   "format": "book",
   "inUniverseDate": {
     "startYear": 43

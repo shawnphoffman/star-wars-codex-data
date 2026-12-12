@@ -9,6 +9,27 @@
     }
   ],
   "displayTitle": "Inferno",
+  "editionIds": [
+    {
+      "type": "isbn10",
+      "value": "0345477553"
+    },
+    {
+      "type": "isbn13",
+      "value": "9780345477552"
+    }
+  ],
+  "editions": [
+    {
+      "extent": 312,
+      "imprint": "Del Rey",
+      "isPrimary": true,
+      "isbn10": "0345477553",
+      "isbn13": "9780345477552",
+      "kind": "print",
+      "onsale": "2007-08-28T00:00:00.000Z"
+    }
+  ],
   "format": "book",
   "inUniverseDate": {
     "startYear": 40

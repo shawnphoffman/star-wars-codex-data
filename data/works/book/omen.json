@@ -9,6 +9,27 @@
     }
   ],
   "displayTitle": "Omen",
+  "editionIds": [
+    {
+      "type": "isbn10",
+      "value": "0345509129"
+    },
+    {
+      "type": "isbn13",
+      "value": "9780345509123"
+    }
+  ],
+  "editions": [
+    {
+      "extent": 272,
+      "imprint": "Del Rey",
+      "isPrimary": true,
+      "isbn10": "0345509129",
+      "isbn13": "9780345509123",
+      "kind": "print",
+      "onsale": "2009-06-23T00:00:00.000Z"
+    }
+  ],
   "format": "book",
   "inUniverseDate": {
     "startYear": 43
