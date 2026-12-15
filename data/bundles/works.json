@@ -59946,9 +59946,10 @@
     "bookType": "other",
     "canonStatus": "canon",
     "displayTitle": "Episodes I - IX (Little Golden Book)",
-    "era": "riseOfTheFirstOrder",
+    "era": "multiEra",
     "format": "book",
     "inUniverseDate": {
+      "endYear": 35,
       "startYear": -32
     },
     "periodical": {
@@ -73061,9 +73062,6 @@
       }
     ],
     "format": "book",
-    "inUniverseDate": {
-      "startYear": 3
-    },
     "legendsEra": "legendsRiseOfTheEmpire",
     "releaseDate": "1984-05-01T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -82584,7 +82582,7 @@
     ],
     "format": "book",
     "inUniverseDate": {
-      "startYear": -1
+      "startYear": 0
     },
     "legendsEra": "legendsRebellion",
     "releaseDate": "1993-09-30T00:00:00.000Z",
@@ -87603,7 +87601,7 @@
     "era": "reignOfTheEmpire",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -22
+      "startYear": -19
     },
     "parentWorkSlug": "kanan",
     "periodical": {
@@ -102935,7 +102933,7 @@
         "onsale": "2019-04-20T00:00:00.000Z"
       }
     ],
-    "era": "newRepublic",
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
       "endYear": 3,
@@ -190304,7 +190302,7 @@
         "onsale": "2022-06-07T00:00:00.000Z"
       }
     ],
-    "era": "fallOfTheJedi",
+    "era": "multiEra",
     "format": "book",
     "inUniverseDate": {
       "startYear": -234
@@ -240588,7 +240586,7 @@
     ],
     "format": "book",
     "inUniverseDate": {
-      "startYear": -1
+      "startYear": 0
     },
     "legendsEra": "legendsRebellion",
     "releaseDate": "1979-09-12T00:00:00.000Z",

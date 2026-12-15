@@ -2,9 +2,10 @@
   "bookType": "other",
   "canonStatus": "canon",
   "displayTitle": "Episodes I - IX (Little Golden Book)",
-  "era": "riseOfTheFirstOrder",
+  "era": "multiEra",
   "format": "book",
   "inUniverseDate": {
+    "endYear": 35,
     "startYear": -32
   },
   "periodical": {
