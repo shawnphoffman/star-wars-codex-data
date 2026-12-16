@@ -30,10 +30,11 @@
       "onsale": "2026-09-01T00:00:00.000Z"
     }
   ],
-  "era": "fallOfTheJedi",
+  "era": "ageOfRebellion",
   "format": "book",
   "inUniverseDate": {
-    "startYear": -19
+    "endYear": 4,
+    "startYear": 0
   },
   "releaseDate": "2026-09-01T00:00:00.000Z",
   "releaseDisplayState": "released",

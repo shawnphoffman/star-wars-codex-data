@@ -8,7 +8,12 @@
     }
   ],
   "displayTitle": "Galactic Tales: The Wesell Run",
+  "era": "fallOfTheJedi",
   "format": "shortStory",
+  "inUniverseDate": {
+    "endYear": -22,
+    "startYear": -32
+  },
   "periodical": {
     "publicationKind": "comic"
   },

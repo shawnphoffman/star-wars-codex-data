@@ -13,7 +13,11 @@
     }
   ],
   "displayTitle": "Tales from the Occlusion Zone: Out with a Bang",
+  "era": "highRepublic",
   "format": "shortStory",
+  "inUniverseDate": {
+    "startYear": -228
+  },
   "periodical": {
     "publicationKind": "comic"
   },

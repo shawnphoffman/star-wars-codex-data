@@ -13,7 +13,11 @@
     }
   ],
   "displayTitle": "Tales of Enlightenment: A Different Perspective",
+  "era": "highRepublic",
   "format": "shortStory",
+  "inUniverseDate": {
+    "startYear": -382
+  },
   "periodical": {
     "publicationKind": "comic"
   },

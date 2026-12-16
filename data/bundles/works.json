@@ -65628,7 +65628,12 @@
       }
     ],
     "displayTitle": "Galactic Tales: The Wesell Run",
+    "era": "fallOfTheJedi",
     "format": "shortStory",
+    "inUniverseDate": {
+      "endYear": -22,
+      "startYear": -32
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -72896,10 +72901,11 @@
         "onsale": "2026-09-01T00:00:00.000Z"
       }
     ],
-    "era": "fallOfTheJedi",
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
-      "startYear": -19
+      "endYear": 4,
+      "startYear": 0
     },
     "releaseDate": "2026-09-01T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -117036,7 +117042,7 @@
       "startYear": -4
     },
     "parentWorkSlug": "rebels-season-1",
-    "releaseDate": "2017-11-24T00:00:00.000Z",
+    "releaseDate": "2014-11-24T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "rebels-s01e09-gathering-forces",
@@ -119203,7 +119209,7 @@
       "startYear": -5
     },
     "parentWorkSlug": "rebels",
-    "releaseDate": "2014-10-03T00:00:00.000Z",
+    "releaseDate": "2015-06-20T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "rebels-season-2",
@@ -119227,7 +119233,7 @@
       "startYear": -5
     },
     "parentWorkSlug": "rebels",
-    "releaseDate": "2014-10-03T00:00:00.000Z",
+    "releaseDate": "2016-09-24T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "rebels-season-3",
@@ -119251,7 +119257,7 @@
       "startYear": -5
     },
     "parentWorkSlug": "rebels",
-    "releaseDate": "2014-10-03T00:00:00.000Z",
+    "releaseDate": "2017-10-16T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "rebels-season-4",
@@ -125340,7 +125346,7 @@
       "startYear": 34
     },
     "parentWorkSlug": "resistance-season-1",
-    "releaseDate": "2018-11-01T00:00:00.000Z",
+    "releaseDate": "2018-11-11T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "resistance-s01e07-signal-from-sector-6",
@@ -132260,10 +132266,10 @@
       }
     ],
     "displayTitle": "Scorched",
-    "era": "riseOfTheFirstOrder",
+    "era": "newRepublic",
     "format": "shortStory",
     "inUniverseDate": {
-      "startYear": 28
+      "startYear": 21
     },
     "releaseDate": "2016-05-03T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -191506,7 +191512,11 @@
       }
     ],
     "displayTitle": "Tales from the Occlusion Zone: Out with a Bang",
+    "era": "highRepublic",
     "format": "shortStory",
+    "inUniverseDate": {
+      "startYear": -228
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -191577,7 +191587,11 @@
       }
     ],
     "displayTitle": "Tales from the Occlusion Zone: Sparks Fly",
+    "era": "highRepublic",
     "format": "shortStory",
+    "inUniverseDate": {
+      "startYear": -228
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -192144,7 +192158,11 @@
       }
     ],
     "displayTitle": "Tales of Enlightenment: A Different Perspective",
+    "era": "highRepublic",
     "format": "shortStory",
+    "inUniverseDate": {
+      "startYear": -382
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -206246,7 +206264,7 @@
       "startYear": -21
     },
     "parentWorkSlug": "the-clone-wars-season-2",
-    "releaseDate": "2010-03-12T00:00:00.000Z",
+    "releaseDate": "2010-03-19T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s02e15-senate-murders",
@@ -206302,7 +206320,7 @@
       "startYear": -21
     },
     "parentWorkSlug": "the-clone-wars-season-2",
-    "releaseDate": "2010-04-03T00:00:00.000Z",
+    "releaseDate": "2010-04-09T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s02e18-the-zillo-beast",
@@ -206330,7 +206348,7 @@
       "startYear": -21
     },
     "parentWorkSlug": "the-clone-wars-season-2",
-    "releaseDate": "2010-04-10T00:00:00.000Z",
+    "releaseDate": "2010-04-16T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s02e19-the-zillo-beast-strikes-back",
@@ -206368,7 +206386,7 @@
       "startYear": -21
     },
     "parentWorkSlug": "the-clone-wars-season-2",
-    "releaseDate": "2010-04-17T00:00:00.000Z",
+    "releaseDate": "2010-04-23T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s02e20-death-trap",
@@ -206406,7 +206424,7 @@
       "startYear": -21
     },
     "parentWorkSlug": "the-clone-wars-season-2",
-    "releaseDate": "2010-04-24T00:00:00.000Z",
+    "releaseDate": "2010-04-30T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s02e21-r2-come-home",
@@ -207105,7 +207123,7 @@
       "startYear": -20
     },
     "parentWorkSlug": "the-clone-wars-season-3",
-    "releaseDate": "2011-03-26T00:00:00.000Z",
+    "releaseDate": "2011-04-01T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s03e22-wookiee-hunt",
@@ -207667,7 +207685,7 @@
       "startYear": -20
     },
     "parentWorkSlug": "the-clone-wars-season-4",
-    "releaseDate": "2010-02-24T00:00:00.000Z",
+    "releaseDate": "2012-02-24T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-clone-wars-s04e19-massacre",
@@ -230447,7 +230465,7 @@
     "title": "The Lost City of the Jedi"
   },
   {
-    "canonStatus": "non-canon",
+    "canonStatus": "canon",
     "creators": [
       {
         "name": "Christian Taylor",
@@ -230476,11 +230494,11 @@
       }
     ],
     "displayTitle": "The Lost One",
+    "era": "fallOfTheJedi",
     "format": "tvEpisode",
     "inUniverseDate": {
       "startYear": -19
     },
-    "legendsEra": "legendsRiseOfTheEmpire",
     "parentWorkSlug": "the-clone-wars-season-6",
     "releaseDate": "2014-03-07T00:00:00.000Z",
     "releaseDisplayState": "released",
