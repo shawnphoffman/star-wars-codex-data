@@ -228,8 +228,7 @@
   "era": "ageOfRebellion",
   "format": "book",
   "inUniverseDate": {
-    "endYear": 3,
-    "startYear": -3
+    "startYear": 3
   },
   "releaseDate": "2020-11-10T00:00:00.000Z",
   "releaseDisplayState": "released",

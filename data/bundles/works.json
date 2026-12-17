@@ -1617,8 +1617,11 @@
         "onsale": "2016-04-05T00:00:00.000Z"
       }
     ],
-    "era": "riseOfTheFirstOrder",
+    "era": "highRepublic",
     "format": "shortStory",
+    "inUniverseDate": {
+      "startYear": -146
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -18710,7 +18713,7 @@
     "era": "reignOfTheEmpire",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -17
+      "startYear": -1
     },
     "parentWorkSlug": "rogue-one-cassian-andor",
     "periodical": {
@@ -36185,7 +36188,7 @@
     "era": "ageOfRebellion",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -3
+      "startYear": 3
     },
     "parentWorkSlug": "darth-vader-2020",
     "periodical": {
@@ -53178,7 +53181,7 @@
       }
     ],
     "displayTitle": "Droids Unplugged",
-    "era": "fallOfTheJedi",
+    "era": "multiEra",
     "format": "periodical",
     "periodical": {
       "publicationKind": "comic"
@@ -53220,7 +53223,7 @@
       }
     ],
     "displayTitle": "Droids Unplugged 1",
-    "era": "riseOfTheFirstOrder",
+    "era": "multiEra",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "endYear": 34,
@@ -56974,7 +56977,7 @@
     ],
     "format": "book",
     "inUniverseDate": {
-      "startYear": -3
+      "startYear": -32
     },
     "legendsEra": "legendsRiseOfTheEmpire",
     "releaseDate": "1999-05-01T00:00:00.000Z",
@@ -63341,7 +63344,7 @@
     "era": "reignOfTheEmpire",
     "format": "animatedShort",
     "inUniverseDate": {
-      "startYear": -1
+      "startYear": -4
     },
     "parentWorkSlug": "forces-of-destiny",
     "releaseDate": "2017-07-09T00:00:00.000Z",
@@ -65107,8 +65110,7 @@
     "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
-      "endYear": 3,
-      "startYear": -3
+      "startYear": 3
     },
     "releaseDate": "2020-11-10T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -75231,10 +75233,10 @@
       }
     ],
     "displayTitle": "Hyperspace Stories: Tides of Terror #01",
-    "era": "reignOfTheEmpire",
+    "era": "fallOfTheJedi",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -19
+      "startYear": -24
     },
     "parentWorkSlug": "hyperspace-stories-tides-of-terror-2",
     "periodical": {
@@ -75284,10 +75286,10 @@
       }
     ],
     "displayTitle": "Hyperspace Stories: Tides of Terror #02",
-    "era": "reignOfTheEmpire",
+    "era": "fallOfTheJedi",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -19
+      "startYear": -24
     },
     "parentWorkSlug": "hyperspace-stories-tides-of-terror-2",
     "periodical": {
@@ -75337,10 +75339,10 @@
       }
     ],
     "displayTitle": "Hyperspace Stories: Tides of Terror #03",
-    "era": "reignOfTheEmpire",
+    "era": "fallOfTheJedi",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -19
+      "startYear": -24
     },
     "parentWorkSlug": "hyperspace-stories-tides-of-terror-2",
     "periodical": {
@@ -75390,10 +75392,10 @@
       }
     ],
     "displayTitle": "Hyperspace Stories: Tides of Terror #04",
-    "era": "reignOfTheEmpire",
+    "era": "fallOfTheJedi",
     "format": "periodicalIssue",
     "inUniverseDate": {
-      "startYear": -19
+      "startYear": -24
     },
     "parentWorkSlug": "hyperspace-stories-tides-of-terror-2",
     "periodical": {
@@ -75463,7 +75465,7 @@
       }
     ],
     "displayTitle": "Hyperspace Stories: Tides of Terror",
-    "era": "reignOfTheEmpire",
+    "era": "fallOfTheJedi",
     "format": "periodical",
     "periodical": {
       "publicationKind": "comic"
@@ -102814,7 +102816,7 @@
         "onsale": "2019-04-20T00:00:00.000Z"
       }
     ],
-    "era": "newRepublic",
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
       "endYear": 5,
@@ -102879,7 +102881,7 @@
         "onsale": "2017-12-15T00:00:00.000Z"
       }
     ],
-    "era": "newRepublic",
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
       "endYear": 3,
@@ -183182,8 +183184,11 @@
       }
     ],
     "displayTitle": "Tales From the Nightlands #1",
-    "era": "highRepublic",
+    "era": "fallOfTheJedi",
     "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -27
+    },
     "parentWorkSlug": "star-wars-tales-from-the-nightlands",
     "periodical": {
       "imprint": "Dark Horse Comics",
@@ -196134,7 +196139,7 @@
       }
     ],
     "displayTitle": "Friends",
-    "era": "multiEra",
+    "era": "reignOfTheEmpire",
     "format": "tvEpisode",
     "parentWorkSlug": "tales-of-the-underworld-season-1",
     "releaseDate": "2025-05-04T00:00:00.000Z",
@@ -196164,7 +196169,7 @@
       }
     ],
     "displayTitle": "One Warrior to Another",
-    "era": "multiEra",
+    "era": "reignOfTheEmpire",
     "format": "tvEpisode",
     "parentWorkSlug": "tales-of-the-underworld-season-1",
     "releaseDate": "2025-05-04T00:00:00.000Z",
@@ -197493,7 +197498,7 @@
     "era": "highRepublic",
     "format": "tvEpisode",
     "inUniverseDate": {
-      "startYear": -132
+      "startYear": -148
     },
     "parentWorkSlug": "the-acolyte-s1",
     "releaseDate": "2024-06-11T00:00:00.000Z",
@@ -197630,7 +197635,7 @@
     "era": "highRepublic",
     "format": "tvEpisode",
     "inUniverseDate": {
-      "startYear": -132
+      "startYear": -148
     },
     "parentWorkSlug": "the-acolyte-s1",
     "releaseDate": "2024-07-09T00:00:00.000Z",

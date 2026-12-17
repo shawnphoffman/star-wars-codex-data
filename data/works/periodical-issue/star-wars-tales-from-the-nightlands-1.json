@@ -43,8 +43,11 @@
     }
   ],
   "displayTitle": "Tales From the Nightlands #1",
-  "era": "highRepublic",
+  "era": "fallOfTheJedi",
   "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": -27
+  },
   "parentWorkSlug": "star-wars-tales-from-the-nightlands",
   "periodical": {
     "imprint": "Dark Horse Comics",

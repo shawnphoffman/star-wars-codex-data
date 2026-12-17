@@ -16,8 +16,11 @@
       "onsale": "2016-04-05T00:00:00.000Z"
     }
   ],
-  "era": "riseOfTheFirstOrder",
+  "era": "highRepublic",
   "format": "shortStory",
+  "inUniverseDate": {
+    "startYear": -146
+  },
   "periodical": {
     "publicationKind": "comic"
   },
