@@ -9,6 +9,16 @@
     }
   ],
   "displayTitle": "Legends Epic Collection: The Original Marvel Years: Droids & Ewoks",
+  "editionIds": [
+    {
+      "type": "isbn13",
+      "value": "9781302956493"
+    },
+    {
+      "type": "isbn10",
+      "value": "1302956493"
+    }
+  ],
   "format": "periodicalIssue",
   "inUniverseDate": {
     "endYear": 3,

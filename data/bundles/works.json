@@ -162196,11 +162196,6 @@
         "slug": "charles-soule"
       },
       {
-        "name": "Greg Park",
-        "role": "writer",
-        "slug": "greg-park"
-      },
-      {
         "name": "Greg Pak",
         "role": "writer",
         "slug": "greg-pak"
@@ -167988,16 +167983,6 @@
     "slug": "star-wars-galaxy-of-adventures-season-2-s02-star-wars-galaxy-of-adventures-s02e18",
     "synopsis": "Obi-Wan Kenobi is a legendary Jedi Master, a hero of the Clone Wars who returned from exile to help the Rebel Alliance in its quest to defeat the Empire.",
     "title": "Obi-Wan Kenobi"
-  },
-  {
-    "canonStatus": "canon",
-    "displayTitle": "The Empire Strikes Back 40th Anniversary",
-    "format": "tvEpisode",
-    "parentWorkSlug": "star-wars-galaxy-of-adventures-season-2-s02",
-    "releaseDisplayState": "announced",
-    "slug": "star-wars-galaxy-of-adventures-season-2-s02-star-wars-galaxy-of-adventures-s02e19",
-    "synopsis": "Celebrate the 40th anniversary of the original Star Wars sequel film, Star Wars: The Empire Strikes Back, with an all-new, extended animated take on the adventure.",
-    "title": "The Empire Strikes Back 40th Anniversary"
   },
   {
     "canonStatus": "canon",
@@ -190720,6 +190705,16 @@
       }
     ],
     "displayTitle": "Legends Epic Collection: The Original Marvel Years: Droids & Ewoks",
+    "editionIds": [
+      {
+        "type": "isbn13",
+        "value": "9781302956493"
+      },
+      {
+        "type": "isbn10",
+        "value": "1302956493"
+      }
+    ],
     "format": "periodicalIssue",
     "inUniverseDate": {
       "endYear": 3,
