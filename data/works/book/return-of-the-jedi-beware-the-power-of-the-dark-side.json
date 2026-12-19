@@ -31,7 +31,7 @@
     {
       "extent": 432,
       "imprint": "Disney-Lucasfilm Press",
-      "isPrimary": false,
+      "isPrimary": true,
       "isbn10": "1484709136",
       "isbn13": "9781484709139",
       "kind": "print",
@@ -39,10 +39,11 @@
     },
     {
       "imprint": "Disney-Lucasfilm Press",
-      "isPrimary": true,
+      "isPrimary": false,
       "isbn10": "148471220X",
       "isbn13": "9781484712207",
-      "kind": "print"
+      "kind": "ebook",
+      "onsale": "2015-09-22T00:00:00.000Z"
     }
   ],
   "era": "ageOfRebellion",

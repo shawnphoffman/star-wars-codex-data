@@ -2485,7 +2485,7 @@
         "isPrimary": false,
         "isbn10": "1368008933",
         "isbn13": "9781368008938",
-        "kind": "print",
+        "kind": "ebook",
         "onsale": "2017-01-03T00:00:00.000Z"
       },
       {
@@ -126846,7 +126846,7 @@
       {
         "extent": 432,
         "imprint": "Disney-Lucasfilm Press",
-        "isPrimary": false,
+        "isPrimary": true,
         "isbn10": "1484709136",
         "isbn13": "9781484709139",
         "kind": "print",
@@ -126854,10 +126854,11 @@
       },
       {
         "imprint": "Disney-Lucasfilm Press",
-        "isPrimary": true,
+        "isPrimary": false,
         "isbn10": "148471220X",
         "isbn13": "9781484712207",
-        "kind": "print"
+        "kind": "ebook",
+        "onsale": "2015-09-22T00:00:00.000Z"
       }
     ],
     "era": "ageOfRebellion",
@@ -165050,7 +165051,7 @@
         "isPrimary": true,
         "isbn10": "0345484886",
         "isbn13": "9780345484888",
-        "kind": "print",
+        "kind": "ebook",
         "onsale": "2005-04-02T00:00:00.000Z"
       }
     ],
@@ -213382,7 +213383,7 @@
         "isPrimary": false,
         "isbn10": "059359794X",
         "isbn13": "9780593597941",
-        "kind": "print",
+        "kind": "ebook",
         "onsale": "2023-11-14T00:00:00.000Z"
       }
     ],
@@ -224482,7 +224483,7 @@
         "isPrimary": false,
         "isbn10": "1368095402",
         "isbn13": "9781368095402",
-        "kind": "print",
+        "kind": "ebook",
         "onsale": "2023-05-02T00:00:00.000Z"
       }
     ],
@@ -229066,6 +229067,7 @@
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-last-jedi-coruscant-nights",
+    "synopsis": "Years after Order 66, Jax Pavan is still striking at the Empire, as a lone guerrilla and as a partner of Whiplash, a resistance cell on Coruscant. When he agrees to smuggle a hunted Whiplash leader off the planet aboard the *Far Ranger*, with the droid I-Five among his crew, Jax reaches out with the Force and learns that the reports of Darth Vader's death are false, and that the Sith Lord is hunting him.",
     "title": "The Last Jedi (Legends)"
   },
   {
@@ -230593,6 +230595,7 @@
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-making-of-star-wars-return-of-the-jedi-enhanced-edition",
+    "synopsis": "J. W. Rinzler's thirtieth-anniversary behind-the-scenes history of *Return of the Jedi*, completing his trilogy of making-of books on the original films. Drawing on the Lucasfilm Archives, it pairs previously unpublished photos, production art, script excerpts and vintage on-set interviews with present-day commentary, following the film from George Lucas's script conferences with Lawrence Kasdan and director Richard Marquand through production.",
     "title": "The Making of Star Wars: Return of the Jedi (Enhanced Edition)"
   },
   {
@@ -230723,6 +230726,7 @@
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-making-of-star-wars-the-empire-strikes-back-enhanced-edition",
+    "synopsis": "J. W. Rinzler's behind-the-scenes history of *The Empire Strikes Back*, the follow-up to his *The Making of Star Wars*. Built from the Lucasfilm Archives and its unpublished interviews, photos and artwork, it traces the script from George Lucas's treatment through drafts by Leigh Brackett and Lawrence Kasdan, the creation of Lando Calrissian, Boba Fett and Yoda, the Hoth location shoot in Norway, and the building of a full-size *Millennium Falcon* and the Dagobah set.",
     "title": "The Making of Star Wars: The Empire Strikes Back (Enhanced Edition)"
   },
   {
@@ -235029,8 +235033,8 @@
         "isPrimary": false,
         "isbn10": "034552988X",
         "isbn13": "9780345529886",
-        "kind": "print",
-        "onsale": "2012-05-28T00:00:00.000Z"
+        "kind": "ebook",
+        "onsale": "2011-03-22T00:00:00.000Z"
       }
     ],
     "format": "book",
