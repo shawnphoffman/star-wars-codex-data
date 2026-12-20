@@ -11,6 +11,10 @@
   "displayTitle": "Episode III Revenge of the Sith: Illustrated Screenplay",
   "editionIds": [
     {
+      "type": "asin",
+      "value": "B000FCK29M"
+    },
+    {
       "type": "isbn10",
       "value": "0345484886"
     },
@@ -21,6 +25,8 @@
   ],
   "editions": [
     {
+      "asin": "B000FCK29M",
+      "extent": 200,
       "imprint": "Del Rey",
       "isPrimary": true,
       "isbn10": "0345484886",

@@ -165037,6 +165037,10 @@
     "displayTitle": "Episode III Revenge of the Sith: Illustrated Screenplay",
     "editionIds": [
       {
+        "type": "asin",
+        "value": "B000FCK29M"
+      },
+      {
         "type": "isbn10",
         "value": "0345484886"
       },
@@ -165047,6 +165051,8 @@
     ],
     "editions": [
       {
+        "asin": "B000FCK29M",
+        "extent": 200,
         "imprint": "Del Rey",
         "isPrimary": true,
         "isbn10": "0345484886",
@@ -184760,7 +184766,8 @@
     ],
     "format": "book",
     "releaseDate": "2027-02-23T00:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "cancelled",
+    "releaseStatus": "cancelled",
     "slug": "star-wars-the-mandalorian-and-grogu-the-deluxe-junior-novelization",
     "synopsis": "A novelization that retells the Star Wars film The Mandalorian and Grogu - and includes sixteen pages of full-color images and a poster. Join the Mandalorian and Grogu as they set off on a mission from the New Republic to save the son of Jabba the Hutt from an evil warlord. This junior novel, which includes sixteen pages of full-color imags and a poster, retells The Mandalorian and Grogu , directed by Jon Favreau, and is sure to thrill fans of all ages.",
     "title": "Star Wars: The Mandalorian and Grogu: The Deluxe Junior Novelization"
@@ -189799,7 +189806,30 @@
   {
     "bookType": "other",
     "canonStatus": "canon",
+    "creators": [
+      {
+        "name": "Pablo Hidalgo",
+        "role": "author",
+        "slug": "pablo-hidalgo"
+      }
+    ],
     "displayTitle": "Starfighter: Visual Dictionary",
+    "editionIds": [
+      {
+        "type": "isbn13",
+        "value": "9798217494255"
+      }
+    ],
+    "editions": [
+      {
+        "extent": 144,
+        "imprint": "DK",
+        "isPrimary": true,
+        "isbn13": "9798217494255",
+        "kind": "print",
+        "onsale": "2027-06-01T00:00:00.000Z"
+      }
+    ],
     "format": "book",
     "inUniverseDate": {
       "startYear": 40
@@ -189807,7 +189837,7 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDate": "2027-05-28T00:00:00.000Z",
+    "releaseDate": "2027-06-01T00:00:00.000Z",
     "releaseDisplayState": "upcoming",
     "slug": "starfighter-visual-dictionary",
     "synopsis": "Announced at New York Comic Con, 2026 And from Pablo Hidalgo and DK Publishing, the next installment in the visual dictionary series will expand your knowledge of in-world lore, with new intel on key heroes and villains as well as new species, new ships and vehicles, and new locations! (May 28, 2027)",
