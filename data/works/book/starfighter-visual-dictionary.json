@@ -11,12 +11,17 @@
   "displayTitle": "Starfighter: Visual Dictionary",
   "editionIds": [
     {
+      "type": "asin",
+      "value": "B0HM3BMKH7"
+    },
+    {
       "type": "isbn13",
       "value": "9798217494255"
     }
   ],
   "editions": [
     {
+      "asin": "B0HM3BMKH7",
       "extent": 144,
       "imprint": "DK",
       "isPrimary": true,

@@ -46013,7 +46013,8 @@
     "displayTitle": "Disney Gallery: The Book of Boba Fett Season 1",
     "format": "tvSeason",
     "parentWorkSlug": "disney-gallery-the-book-of-boba-fett",
-    "releaseDisplayState": "announced",
+    "releaseDate": "2022-05-04T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "disney-gallery-the-book-of-boba-fett-season-1-s01",
     "title": "Disney Gallery: The Book of Boba Fett Season 1"
   },
@@ -100011,7 +100012,8 @@
     "displayTitle": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past Season 1",
     "format": "tvSeason",
     "parentWorkSlug": "lego-star-wars-rebuild-the-galaxy-pieces-of-the-past",
-    "releaseDisplayState": "announced",
+    "releaseDate": "2025-09-19T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "lego-star-wars-rebuild-the-galaxy-pieces-of-the-past-season-1-s01",
     "title": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past Season 1"
   },
@@ -100056,7 +100058,8 @@
     "displayTitle": "LEGO Star Wars: Rebuild the Galaxy Season 1",
     "format": "tvSeason",
     "parentWorkSlug": "lego-star-wars-rebuild-the-galaxy",
-    "releaseDisplayState": "announced",
+    "releaseDate": "2024-09-13T00:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "lego-star-wars-rebuild-the-galaxy-season-1-s01",
     "title": "LEGO Star Wars: Rebuild the Galaxy Season 1"
   },
@@ -187632,14 +187635,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E1",
+    "displayTitle": "A New Threat",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e1-e01",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E1"
+    "title": "A New Threat"
   },
   {
     "canonStatus": "non-canon",
@@ -187655,14 +187658,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E2",
+    "displayTitle": "A Hidden Weapon",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e2-e02",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E2"
+    "title": "A Hidden Weapon"
   },
   {
     "canonStatus": "non-canon",
@@ -187678,14 +187681,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E3",
+    "displayTitle": "Voice From the Past",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e3-e03",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E3"
+    "title": "Voice From the Past"
   },
   {
     "canonStatus": "non-canon",
@@ -187701,14 +187704,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E4",
+    "displayTitle": "Nawaam Attacks",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e4-e04",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E4"
+    "title": "Nawaam Attacks"
   },
   {
     "canonStatus": "non-canon",
@@ -187724,14 +187727,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E5",
+    "displayTitle": "The Storm of Violence",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e5-e05",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E5"
+    "title": "The Storm of Violence"
   },
   {
     "canonStatus": "non-canon",
@@ -187747,14 +187750,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E6",
+    "displayTitle": "Light of the Force",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e6-e06",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E6"
+    "title": "Light of the Force"
   },
   {
     "canonStatus": "non-canon",
@@ -187770,14 +187773,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E7",
+    "displayTitle": "The Jedi Strike Back",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e7-e07",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E7"
+    "title": "The Jedi Strike Back"
   },
   {
     "canonStatus": "non-canon",
@@ -187793,14 +187796,14 @@
         "slug": "shunsuke-tada"
       }
     ],
-    "displayTitle": "Visions Presents - The Ninth Jedi Season 1 S1E8",
+    "displayTitle": "The Ninth Jedi",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01",
     "releaseDate": "2026-08-05T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-visions-presents-the-ninth-jedi-visions-presents-the-ninth-jedi-season-1-s01-visions-presents-the-ninth-jedi-season-1-s1e8-e08",
-    "title": "Visions Presents - The Ninth Jedi Season 1 S1E8"
+    "title": "The Ninth Jedi"
   },
   {
     "canonStatus": "non-canon",
@@ -188510,7 +188513,7 @@
         "slug": "hitoshi-haga"
       }
     ],
-    "displayTitle": "Visions S03E06: The Lost Ones",
+    "displayTitle": "The Lost Ones",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-visions-volume-3-s03",
     "releaseDate": "2025-10-29T00:00:00.000Z",
@@ -188518,7 +188521,7 @@
     "releaseStatus": "released",
     "slug": "star-wars-visions-volume-3-s03-star-wars-visions-the-lost-ones-s03e06",
     "synopsis": "While helping refugees escape disaster, an incognito F is forced to confront the ghosts of her past.",
-    "title": "Star Wars: Visions S03E06: The Lost Ones"
+    "title": "The Lost Ones"
   },
   {
     "canonStatus": "non-canon",
@@ -189816,12 +189819,17 @@
     "displayTitle": "Starfighter: Visual Dictionary",
     "editionIds": [
       {
+        "type": "asin",
+        "value": "B0HM3BMKH7"
+      },
+      {
         "type": "isbn13",
         "value": "9798217494255"
       }
     ],
     "editions": [
       {
+        "asin": "B0HM3BMKH7",
         "extent": 144,
         "imprint": "DK",
         "isPrimary": true,
