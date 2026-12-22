@@ -46014,7 +46014,8 @@
     "format": "tvSeason",
     "parentWorkSlug": "disney-gallery-the-book-of-boba-fett",
     "releaseDate": "2022-05-04T00:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "disney-gallery-the-book-of-boba-fett-season-1-s01",
     "title": "Disney Gallery: The Book of Boba Fett Season 1"
   },
@@ -100013,7 +100014,8 @@
     "format": "tvSeason",
     "parentWorkSlug": "lego-star-wars-rebuild-the-galaxy-pieces-of-the-past",
     "releaseDate": "2025-09-19T00:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "lego-star-wars-rebuild-the-galaxy-pieces-of-the-past-season-1-s01",
     "title": "LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past Season 1"
   },
@@ -100059,7 +100061,8 @@
     "format": "tvSeason",
     "parentWorkSlug": "lego-star-wars-rebuild-the-galaxy",
     "releaseDate": "2024-09-13T00:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "lego-star-wars-rebuild-the-galaxy-season-1-s01",
     "title": "LEGO Star Wars: Rebuild the Galaxy Season 1"
   },
@@ -144356,7 +144359,7 @@
     "title": "Star Wars (1977) #99: Touch of the Goddess"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Jeff Youngquist",
@@ -144366,6 +144369,7 @@
     ],
     "displayTitle": "Star Wars 1977 Facsimile Edition (2025) #1",
     "format": "periodicalIssue",
+    "legendsEra": "legendsRebellion",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -166487,7 +166491,7 @@
     "title": "Malani the Warrior"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Howard Chaykin",
@@ -166512,6 +166516,7 @@
     ],
     "displayTitle": "Facsimile Edition (2019) #1",
     "format": "periodicalIssue",
+    "legendsEra": "legendsRebellion",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -166629,6 +166634,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Fun with Nubs",
+    "era": "highRepublic",
     "format": "tvSeries",
     "releaseDate": "2024-06-14T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -166973,6 +166979,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Galactic Pals",
+    "era": "riseOfTheFirstOrder",
     "format": "tvSeries",
     "releaseDate": "2022-04-12T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -168579,6 +168586,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Galaxy of Creatures",
+    "era": "riseOfTheFirstOrder",
     "format": "tvSeries",
     "releaseDate": "2021-10-14T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -184497,10 +184505,10 @@
     "title": "Star Wars: The Force Unleashed II"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "The Force Unleashed Ultimate Sith Edition",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsInfinities",
     "releaseDate": "2009-12-15T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -214970,7 +214978,7 @@
     "title": "The Force Unleashed II"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "W. Haden Blackman",
@@ -214985,6 +214993,7 @@
     ],
     "displayTitle": "The Force Unleashed II (2010)",
     "format": "periodicalIssue",
+    "legendsEra": "legendsRiseOfTheEmpire",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -235570,7 +235579,7 @@
     "title": "The Only Good Clanker"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Michael Kelleher",
@@ -235585,6 +235594,7 @@
     ],
     "displayTitle": "The Original Marvel Years 50 Facsimile Edition (2019) #1",
     "format": "periodicalIssue",
+    "legendsEra": "legendsRebellion",
     "periodical": {
       "publicationKind": "comic"
     },

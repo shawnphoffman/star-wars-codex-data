@@ -1,5 +1,5 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "creators": [
     {
       "name": "W. Haden Blackman",
@@ -14,6 +14,7 @@
   ],
   "displayTitle": "The Force Unleashed II (2010)",
   "format": "periodicalIssue",
+  "legendsEra": "legendsRiseOfTheEmpire",
   "periodical": {
     "publicationKind": "comic"
   },

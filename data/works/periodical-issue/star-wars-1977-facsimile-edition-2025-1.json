@@ -1,5 +1,5 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "creators": [
     {
       "name": "Jeff Youngquist",
@@ -9,6 +9,7 @@
   ],
   "displayTitle": "Star Wars 1977 Facsimile Edition (2025) #1",
   "format": "periodicalIssue",
+  "legendsEra": "legendsRebellion",
   "periodical": {
     "publicationKind": "comic"
   },

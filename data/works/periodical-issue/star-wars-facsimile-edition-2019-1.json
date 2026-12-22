@@ -1,5 +1,5 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "creators": [
     {
       "name": "Howard Chaykin",
@@ -24,6 +24,7 @@
   ],
   "displayTitle": "Facsimile Edition (2019) #1",
   "format": "periodicalIssue",
+  "legendsEra": "legendsRebellion",
   "periodical": {
     "publicationKind": "comic"
   },
