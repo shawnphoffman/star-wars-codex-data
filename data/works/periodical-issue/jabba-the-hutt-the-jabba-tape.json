@@ -48,6 +48,10 @@
   ],
   "displayTitle": "Jabba the Hutt: The Jabba Tape",
   "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": 4
+  },
+  "legendsEra": "legendsRebellion",
   "periodical": {
     "publicationKind": "comic"
   },
