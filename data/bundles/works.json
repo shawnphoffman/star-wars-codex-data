@@ -4041,12 +4041,14 @@
       }
     ],
     "displayTitle": "Age Of Resistance: Rey (2019) #1",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "age-of-resistance",
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-09-18T12:00:00.000Z",
+    "releaseDisplayState": "upcoming",
     "slug": "age-of-resistance-rey-2019-1",
     "title": "Age Of Resistance: Rey (2019) #1"
   },
@@ -13388,6 +13390,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Boba Fett: Black, White & Red",
+    "era": "ageOfRebellion",
     "format": "periodical",
     "periodical": {
       "publicationKind": "comic"
@@ -13443,6 +13446,7 @@
       }
     ],
     "displayTitle": "Boba Fett: Black, White & Red (2025) #1",
+    "era": "ageOfRebellion",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "startYear": 1
@@ -13498,6 +13502,7 @@
       }
     ],
     "displayTitle": "Boba Fett: Black, White & Red (2025) #2",
+    "era": "ageOfRebellion",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "startYear": 1
@@ -13553,6 +13558,7 @@
       }
     ],
     "displayTitle": "Boba Fett: Black, White & Red (2025) #3",
+    "era": "ageOfRebellion",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "startYear": 1
@@ -13614,10 +13620,8 @@
       }
     ],
     "displayTitle": "Boba Fett: Black, White & Red (2025) #4",
+    "era": "ageOfRebellion",
     "format": "periodicalIssue",
-    "inUniverseDate": {
-      "startYear": 1
-    },
     "parentWorkSlug": "boba-fett-black-white-red",
     "periodical": {
       "imprint": "Marvel Comics",
@@ -44285,9 +44289,10 @@
     "title": "Dawn of the Jedi #0 (3rd printing)"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Dawn of the Jedi #0",
     "format": "periodicalIssue",
+    "legendsEra": "legendsBeforeTheRepublic",
     "parentWorkSlug": "dawn-of-the-jedi-force-storm-2012",
     "periodical": {
       "publicationKind": "comic"
@@ -67341,6 +67346,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026)",
+    "era": "riseOfTheFirstOrder",
     "format": "periodical",
     "periodical": {
       "publicationKind": "comic"
@@ -67401,6 +67407,7 @@
       }
     ],
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026) #1",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "galaxys-edge-echoes-of-the-empire-2026",
     "periodical": {
@@ -67503,6 +67510,7 @@
       }
     ],
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026) #2",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "galaxys-edge-echoes-of-the-empire-2026",
     "periodical": {
@@ -67565,7 +67573,7 @@
       }
     ],
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026) #3",
-    "era": "newRepublic",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "galaxys-edge-echoes-of-the-empire-2026",
     "periodical": {
@@ -67629,7 +67637,7 @@
       }
     ],
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026) #4",
-    "era": "newRepublic",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "galaxys-edge-echoes-of-the-empire-2026",
     "periodical": {
@@ -67692,7 +67700,7 @@
       }
     ],
     "displayTitle": "Galaxy's Edge: Echoes of the Empire (2026) #5",
-    "era": "newRepublic",
+    "era": "riseOfTheFirstOrder",
     "format": "periodicalIssue",
     "parentWorkSlug": "galaxys-edge-echoes-of-the-empire-2026",
     "periodical": {
@@ -222181,6 +222189,7 @@
       }
     ],
     "displayTitle": "The High Republic Adventures: Pathfinders #5",
+    "era": "highRepublic",
     "format": "periodicalIssue",
     "parentWorkSlug": "the-high-republic-adventures-pathfinders",
     "periodical": {

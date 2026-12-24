@@ -38,12 +38,14 @@
     }
   ],
   "displayTitle": "Age Of Resistance: Rey (2019) #1",
+  "era": "riseOfTheFirstOrder",
   "format": "periodicalIssue",
   "parentWorkSlug": "age-of-resistance",
   "periodical": {
     "publicationKind": "comic"
   },
-  "releaseDisplayState": "announced",
+  "releaseDate": "2019-09-18T12:00:00.000Z",
+  "releaseDisplayState": "upcoming",
   "slug": "age-of-resistance-rey-2019-1",
   "title": "Age Of Resistance: Rey (2019) #1"
 }

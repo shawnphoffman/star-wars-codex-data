@@ -1,7 +1,8 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "displayTitle": "Dawn of the Jedi #0",
   "format": "periodicalIssue",
+  "legendsEra": "legendsBeforeTheRepublic",
   "parentWorkSlug": "dawn-of-the-jedi-force-storm-2012",
   "periodical": {
     "publicationKind": "comic"
