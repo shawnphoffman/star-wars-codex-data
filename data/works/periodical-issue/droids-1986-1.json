@@ -1,0 +1,67 @@
+{
+  "canonStatus": "non-canon",
+  "creators": [
+    {
+      "name": "Dave Manak",
+      "role": "writer",
+      "slug": "dave-manak"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "penciler",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Carlos Garzon",
+      "role": "inker",
+      "slug": "carlos-garzon"
+    },
+    {
+      "name": "Grace Kremer",
+      "role": "letterer",
+      "slug": "grace-kremer"
+    },
+    {
+      "name": "Marie Severin",
+      "role": "colorist",
+      "slug": "marie-severin"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "coverArtist",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Sid Jacobson",
+      "role": "editor",
+      "slug": "sid-jacobson"
+    },
+    {
+      "name": "Tom DeFalco",
+      "role": "editor",
+      "slug": "tom-defalco"
+    },
+    {
+      "name": "Jim Shooter",
+      "role": "editor",
+      "slug": "jim-shooter"
+    }
+  ],
+  "displayTitle": "Droids (1986) #1",
+  "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": -15
+  },
+  "legendsEra": "legendsRiseOfTheEmpire",
+  "parentWorkSlug": "droids-1986",
+  "periodical": {
+    "pageCount": 22,
+    "publicationKind": "comic"
+  },
+  "releaseDate": "1986-02-01T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
+  "slug": "droids-1986-1",
+  "synopsis": "R2-D2 and C-3PO are sent by the Intergalactic Droid Agency to the tiny planet Dodz to serve their new master, crystal merchant Lott Kemp. But when the droids arrive on Dodz they discover that Kemp has gone missing and his home has been destroyed, thus a new adventure begins!",
+  "title": "Droids (1986) #1"
+}

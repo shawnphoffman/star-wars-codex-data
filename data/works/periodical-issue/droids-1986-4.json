@@ -1,0 +1,77 @@
+{
+  "canonStatus": "non-canon",
+  "creators": [
+    {
+      "name": "Dave Manak",
+      "role": "writer",
+      "slug": "dave-manak"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "penciler",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Warren Kremer",
+      "role": "penciler",
+      "slug": "warren-kremer"
+    },
+    {
+      "name": "Jon Dagostino",
+      "role": "inker",
+      "slug": "jon-dagostino"
+    },
+    {
+      "name": "Jacqueline Roettcher",
+      "role": "inker",
+      "slug": "jacqueline-roettcher"
+    },
+    {
+      "name": "Grace Kremer",
+      "role": "letterer",
+      "slug": "grace-kremer"
+    },
+    {
+      "name": "George Roussos",
+      "role": "colorist",
+      "slug": "george-roussos"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "coverArtist",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Sid Jacobson",
+      "role": "editor",
+      "slug": "sid-jacobson"
+    },
+    {
+      "name": "Tom DeFalco",
+      "role": "editor",
+      "slug": "tom-defalco"
+    },
+    {
+      "name": "Jim Shooter",
+      "role": "editor",
+      "slug": "jim-shooter"
+    }
+  ],
+  "displayTitle": "Droids (1986) #4",
+  "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": -15
+  },
+  "legendsEra": "legendsRiseOfTheEmpire",
+  "parentWorkSlug": "droids-1986",
+  "periodical": {
+    "pageCount": 24,
+    "publicationKind": "comic"
+  },
+  "releaseDate": "1986-07-15T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
+  "slug": "droids-1986-4",
+  "synopsis": "The droids babysit an alien baby whose parents' ship careens out of control and into a time warp. Then, they find themselves on Endor, interacting with Wicket and the other Ewoks!",
+  "title": "Droids (1986) #4"
+}

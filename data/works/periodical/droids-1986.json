@@ -2,10 +2,11 @@
   "canonStatus": "non-canon",
   "displayTitle": "Droids (1986)",
   "format": "periodical",
+  "legendsEra": "legendsRiseOfTheEmpire",
   "periodical": {
     "publicationKind": "comic"
   },
-  "releaseDate": "1987-01-13T00:00:00.000Z",
+  "releaseDate": "1986-02-01T00:00:00.000Z",
   "releaseDisplayState": "released",
   "releaseStatus": "released",
   "slug": "droids-1986",

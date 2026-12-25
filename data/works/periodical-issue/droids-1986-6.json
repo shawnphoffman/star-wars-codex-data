@@ -1,0 +1,67 @@
+{
+  "canonStatus": "non-canon",
+  "creators": [
+    {
+      "name": "Dave Manak",
+      "role": "writer",
+      "slug": "dave-manak"
+    },
+    {
+      "name": "Ernie Colon",
+      "role": "penciler",
+      "slug": "ernie-colon"
+    },
+    {
+      "name": "Marie Severin",
+      "role": "inker",
+      "slug": "marie-severin"
+    },
+    {
+      "name": "Ed King",
+      "role": "letterer",
+      "slug": "ed-king"
+    },
+    {
+      "name": "Marie Severin",
+      "role": "colorist",
+      "slug": "marie-severin"
+    },
+    {
+      "name": "Sid Jacobson",
+      "role": "editor",
+      "slug": "sid-jacobson"
+    },
+    {
+      "name": "Tom DeFalco",
+      "role": "editor",
+      "slug": "tom-defalco"
+    },
+    {
+      "name": "Jim Shooter",
+      "role": "editor",
+      "slug": "jim-shooter"
+    },
+    {
+      "name": "Ernie Colon",
+      "role": "coverArtist",
+      "slug": "ernie-colon"
+    }
+  ],
+  "displayTitle": "Droids (1986) #6",
+  "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": 0
+  },
+  "legendsEra": "legendsRebellion",
+  "parentWorkSlug": "droids-1986",
+  "periodical": {
+    "pageCount": 24,
+    "publicationKind": "comic"
+  },
+  "releaseDate": "1986-11-18T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
+  "slug": "droids-1986-6",
+  "synopsis": "It's Star Wars According to the Droids, Book I!",
+  "title": "Droids (1986) #6"
+}

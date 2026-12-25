@@ -1,0 +1,72 @@
+{
+  "canonStatus": "non-canon",
+  "creators": [
+    {
+      "name": "Dave Manak",
+      "role": "writer",
+      "slug": "dave-manak"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "penciler",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Joe Sinnott",
+      "role": "inker",
+      "slug": "joe-sinnott"
+    },
+    {
+      "name": "Grace Kremer",
+      "role": "letterer",
+      "slug": "grace-kremer"
+    },
+    {
+      "name": "George Roussos",
+      "role": "colorist",
+      "slug": "george-roussos"
+    },
+    {
+      "name": "John Romita Sr.",
+      "role": "coverArtist",
+      "slug": "john-romita-sr"
+    },
+    {
+      "name": "Joe Sinnott",
+      "role": "coverArtist",
+      "slug": "joe-sinnott"
+    },
+    {
+      "name": "Sid Jacobson",
+      "role": "editor",
+      "slug": "sid-jacobson"
+    },
+    {
+      "name": "Tom DeFalco",
+      "role": "editor",
+      "slug": "tom-defalco"
+    },
+    {
+      "name": "Jim Shooter",
+      "role": "editor",
+      "slug": "jim-shooter"
+    }
+  ],
+  "displayTitle": "Droids (1986) #3",
+  "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": -15
+  },
+  "legendsEra": "legendsRiseOfTheEmpire",
+  "parentWorkSlug": "droids-1986",
+  "periodical": {
+    "pageCount": 23,
+    "publicationKind": "comic"
+  },
+  "releaseDate": "1986-05-13T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
+  "slug": "droids-1986-3",
+  "synopsis": "C-3PO and R2-D2 are purchased by Ambassador Zell, who wants the droids to look after his son, Llez, while he's away on business, but the boy feels neglected, and runs away and joins the space pirate Reddjak and his crew, who are using the boy to get to Zell.",
+  "title": "Droids (1986) #3"
+}

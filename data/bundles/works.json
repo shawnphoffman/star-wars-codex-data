@@ -4048,7 +4048,8 @@
       "publicationKind": "comic"
     },
     "releaseDate": "2019-09-18T12:00:00.000Z",
-    "releaseDisplayState": "upcoming",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "age-of-resistance-rey-2019-1",
     "title": "Age Of Resistance: Rey (2019) #1"
   },
@@ -44270,7 +44271,7 @@
         "slug": "rodolfo-migliari"
       }
     ],
-    "displayTitle": "Dawn of the Jedi #0 (3rd printing)",
+    "displayTitle": "Dawn of the Jedi #0",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "startYear": -25793
@@ -44286,21 +44287,6 @@
     "releaseStatus": "released",
     "slug": "dawn-of-the-jedi-0",
     "synopsis": "It began with the mysterious pyramid ships--the Tho Yor--scattered to the eight corners of the galaxy, and ended with the establishment of an Order that would change the universe forever. Here's your first look at the Star Wars of 25,000 years ago--before there were lightsabers, when the ties to the Force were new, and before the Jedi spread out into the galaxy. * The official guide for readers of Star Wars: Dawn of the Jedi! * The Ostrander/Duursema team returns to Star Wars!",
-    "title": "Dawn of the Jedi #0 (3rd printing)"
-  },
-  {
-    "canonStatus": "non-canon",
-    "displayTitle": "Dawn of the Jedi #0",
-    "format": "periodicalIssue",
-    "legendsEra": "legendsBeforeTheRepublic",
-    "parentWorkSlug": "dawn-of-the-jedi-force-storm-2012",
-    "periodical": {
-      "publicationKind": "comic"
-    },
-    "releaseDate": "2012-02-01T00:00:00.000Z",
-    "releaseDisplayState": "released",
-    "releaseStatus": "released",
-    "slug": "dawn-of-the-jedi-0-2012",
     "title": "Dawn of the Jedi #0"
   },
   {
@@ -44376,7 +44362,7 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDate": "2012-02-01T00:00:00.000Z",
+    "releaseDate": "2012-03-21T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "dawn-of-the-jedi-force-storm-2012",
@@ -52905,14 +52891,437 @@
     "canonStatus": "non-canon",
     "displayTitle": "Droids (1986)",
     "format": "periodical",
+    "legendsEra": "legendsRiseOfTheEmpire",
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDate": "1987-01-13T00:00:00.000Z",
+    "releaseDate": "1986-02-01T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "droids-1986",
     "title": "Droids (1986)"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "Dave Manak",
+        "role": "writer",
+        "slug": "dave-manak"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "penciler",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Carlos Garzon",
+        "role": "inker",
+        "slug": "carlos-garzon"
+      },
+      {
+        "name": "Grace Kremer",
+        "role": "letterer",
+        "slug": "grace-kremer"
+      },
+      {
+        "name": "Marie Severin",
+        "role": "colorist",
+        "slug": "marie-severin"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "coverArtist",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      }
+    ],
+    "displayTitle": "Droids (1986) #1",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -15
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 22,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-02-01T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-1",
+    "synopsis": "R2-D2 and C-3PO are sent by the Intergalactic Droid Agency to the tiny planet Dodz to serve their new master, crystal merchant Lott Kemp. But when the droids arrive on Dodz they discover that Kemp has gone missing and his home has been destroyed, thus a new adventure begins!",
+    "title": "Droids (1986) #1"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "Dave Manak",
+        "role": "writer",
+        "slug": "dave-manak"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "penciler",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Al Williamson",
+        "role": "inker",
+        "slug": "al-williamson"
+      },
+      {
+        "name": "Jon Dagostino",
+        "role": "inker",
+        "slug": "jon-dagostino"
+      },
+      {
+        "name": "Grace Kremer",
+        "role": "letterer",
+        "slug": "grace-kremer"
+      },
+      {
+        "name": "George Roussos",
+        "role": "colorist",
+        "slug": "george-roussos"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "coverArtist",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      }
+    ],
+    "displayTitle": "Droids (1986) #2",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -15
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 23,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-03-18T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-2",
+    "synopsis": "What does it mean for the droids when a high powered laser enters the picture?",
+    "title": "Droids (1986) #2"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "Dave Manak",
+        "role": "writer",
+        "slug": "dave-manak"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "penciler",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Joe Sinnott",
+        "role": "inker",
+        "slug": "joe-sinnott"
+      },
+      {
+        "name": "Grace Kremer",
+        "role": "letterer",
+        "slug": "grace-kremer"
+      },
+      {
+        "name": "George Roussos",
+        "role": "colorist",
+        "slug": "george-roussos"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "coverArtist",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Joe Sinnott",
+        "role": "coverArtist",
+        "slug": "joe-sinnott"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      }
+    ],
+    "displayTitle": "Droids (1986) #3",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -15
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 23,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-05-13T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-3",
+    "synopsis": "C-3PO and R2-D2 are purchased by Ambassador Zell, who wants the droids to look after his son, Llez, while he's away on business, but the boy feels neglected, and runs away and joins the space pirate Reddjak and his crew, who are using the boy to get to Zell.",
+    "title": "Droids (1986) #3"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "Dave Manak",
+        "role": "writer",
+        "slug": "dave-manak"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "penciler",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Warren Kremer",
+        "role": "penciler",
+        "slug": "warren-kremer"
+      },
+      {
+        "name": "Jon Dagostino",
+        "role": "inker",
+        "slug": "jon-dagostino"
+      },
+      {
+        "name": "Jacqueline Roettcher",
+        "role": "inker",
+        "slug": "jacqueline-roettcher"
+      },
+      {
+        "name": "Grace Kremer",
+        "role": "letterer",
+        "slug": "grace-kremer"
+      },
+      {
+        "name": "George Roussos",
+        "role": "colorist",
+        "slug": "george-roussos"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "coverArtist",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      }
+    ],
+    "displayTitle": "Droids (1986) #4",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -15
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 24,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-07-15T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-4",
+    "synopsis": "The droids babysit an alien baby whose parents' ship careens out of control and into a time warp. Then, they find themselves on Endor, interacting with Wicket and the other Ewoks!",
+    "title": "Droids (1986) #4"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "George Carragone",
+        "role": "writer",
+        "slug": "george-carragone"
+      },
+      {
+        "name": "Mary Wilshire",
+        "role": "penciler",
+        "slug": "mary-wilshire"
+      },
+      {
+        "name": "Al Williamson",
+        "role": "inker",
+        "slug": "al-williamson"
+      },
+      {
+        "name": "Grace Kremer",
+        "role": "letterer",
+        "slug": "grace-kremer"
+      },
+      {
+        "name": "George Roussos",
+        "role": "colorist",
+        "slug": "george-roussos"
+      },
+      {
+        "name": "John Romita Sr.",
+        "role": "coverArtist",
+        "slug": "john-romita-sr"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      }
+    ],
+    "displayTitle": "Droids (1986) #5",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": -15
+    },
+    "legendsEra": "legendsRiseOfTheEmpire",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 24,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-09-16T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-5",
+    "synopsis": "What happens when C-3PO and R2-D2 get separated?",
+    "title": "Droids (1986) #5"
+  },
+  {
+    "canonStatus": "non-canon",
+    "creators": [
+      {
+        "name": "Dave Manak",
+        "role": "writer",
+        "slug": "dave-manak"
+      },
+      {
+        "name": "Ernie Colon",
+        "role": "penciler",
+        "slug": "ernie-colon"
+      },
+      {
+        "name": "Marie Severin",
+        "role": "inker",
+        "slug": "marie-severin"
+      },
+      {
+        "name": "Ed King",
+        "role": "letterer",
+        "slug": "ed-king"
+      },
+      {
+        "name": "Marie Severin",
+        "role": "colorist",
+        "slug": "marie-severin"
+      },
+      {
+        "name": "Sid Jacobson",
+        "role": "editor",
+        "slug": "sid-jacobson"
+      },
+      {
+        "name": "Tom DeFalco",
+        "role": "editor",
+        "slug": "tom-defalco"
+      },
+      {
+        "name": "Jim Shooter",
+        "role": "editor",
+        "slug": "jim-shooter"
+      },
+      {
+        "name": "Ernie Colon",
+        "role": "coverArtist",
+        "slug": "ernie-colon"
+      }
+    ],
+    "displayTitle": "Droids (1986) #6",
+    "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": 0
+    },
+    "legendsEra": "legendsRebellion",
+    "parentWorkSlug": "droids-1986",
+    "periodical": {
+      "pageCount": 24,
+      "publicationKind": "comic"
+    },
+    "releaseDate": "1986-11-18T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
+    "slug": "droids-1986-6",
+    "synopsis": "It's Star Wars According to the Droids, Book I!",
+    "title": "Droids (1986) #6"
   },
   {
     "canonStatus": "non-canon",
@@ -64275,54 +64684,14 @@
         "slug": "marc-guggenheim"
       },
       {
-        "name": "Greg Pak",
-        "role": "writer",
-        "slug": "greg-pak"
-      },
-      {
         "name": "Mark Paniccia",
         "role": "editor",
         "slug": "mark-paniccia"
       },
       {
-        "name": "Joe Caramagna",
-        "role": "letterer",
-        "slug": "joe-caramagna"
-      },
-      {
         "name": "Clayton Cowles",
         "role": "letterer",
         "slug": "clayton-cowles"
-      },
-      {
-        "name": "Ramon Rosanas",
-        "role": "inker",
-        "slug": "ramon-rosanas"
-      },
-      {
-        "name": "Ibraim Roberson",
-        "role": "inker",
-        "slug": "ibraim-roberson"
-      },
-      {
-        "name": "Ramon Rosanas",
-        "role": "penciler",
-        "slug": "ramon-rosanas"
-      },
-      {
-        "name": "Ibraim Roberson",
-        "role": "penciler",
-        "slug": "ibraim-roberson"
-      },
-      {
-        "name": "Guru Efx",
-        "role": "colorist",
-        "slug": "guru-efx"
-      },
-      {
-        "name": "Rachelle Rosenberg",
-        "role": "colorist",
-        "slug": "rachelle-rosenberg"
       },
       {
         "name": "Phil Noto",
@@ -66214,9 +66583,9 @@
     "canonStatus": "canon",
     "creators": [
       {
-        "name": "George Lucas",
+        "name": "Ella Patrick",
         "role": "writer",
-        "slug": "george-lucas"
+        "slug": "ella-patrick"
       }
     ],
     "displayTitle": "Galaxy Of Adventures: Heroes & Villains",
@@ -72107,7 +72476,7 @@
     "creators": [
       {
         "name": "Jesus Redondo",
-        "role": "writer",
+        "role": "artist",
         "slug": "jesus-redondo"
       },
       {
@@ -164861,16 +165230,6 @@
         "name": "R.A. Salvatore",
         "role": "writer",
         "slug": "r-a-salvatore"
-      },
-      {
-        "name": "Henry Gilroy",
-        "role": "writer",
-        "slug": "henry-gilroy"
-      },
-      {
-        "name": "Jan Duursema",
-        "role": "penciler",
-        "slug": "jan-duursema"
       }
     ],
     "displayTitle": "Episode II Attack of the Clones",
@@ -164880,16 +165239,8 @@
         "value": "0345428811"
       },
       {
-        "type": "isbn10",
-        "value": "1302900757"
-      },
-      {
         "type": "isbn13",
         "value": "9780345428813"
-      },
-      {
-        "type": "isbn13",
-        "value": "9781302900755"
       }
     ],
     "editions": [
@@ -164901,15 +165252,6 @@
         "isbn13": "9780345428813",
         "kind": "print",
         "onsale": "2002-04-23T00:00:00.000Z"
-      },
-      {
-        "extent": 152,
-        "imprint": "Marvel Comics",
-        "isPrimary": false,
-        "isbn10": "1302900757",
-        "isbn13": "9781302900755",
-        "kind": "print",
-        "onsale": "2016-09-07T00:00:00.000Z"
       }
     ],
     "format": "book",
@@ -218035,7 +218377,7 @@
       "imprint": "Dark Horse Comics",
       "publicationKind": "comic"
     },
-    "releaseDate": "2021-12-15T00:00:00.000Z",
+    "releaseDate": "2023-12-06T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "the-high-republic-adventures",
@@ -220417,7 +220759,7 @@
     "inUniverseDate": {
       "startYear": -230
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2021",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -220448,7 +220790,7 @@
     "inUniverseDate": {
       "startYear": -382
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2022",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -220706,13 +221048,13 @@
         "slug": "stefano-simeone"
       }
     ],
-    "displayTitle": "Crash And The Gang Do What They Do",
+    "displayTitle": "Crash and the Crew Do What They Do",
     "era": "highRepublic",
     "format": "periodicalIssue",
     "inUniverseDate": {
       "startYear": -230
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2021",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -220721,7 +221063,7 @@
     "releaseStatus": "released",
     "slug": "the-high-republic-adventures-annual-2021-crash-and-the-crew-do-what-they-do",
     "synopsis": "It features stories from all five authors of the Star Wars: The High Republic multimedia project.\n\nJoin all five High Republic authors, together in one book for the first time ever, as they each explore different corners of the galaxy during the height of the Galactic Republic. From daring Jedi, to the always adventurous Geode, and nefarious Nihil, The High Republic Adventures Annual has it all!",
-    "title": "Crash And The Gang Do What They Do"
+    "title": "Crash and the Crew Do What They Do"
   },
   {
     "canonStatus": "canon",
@@ -220783,7 +221125,7 @@
     "inUniverseDate": {
       "startYear": -233
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2021",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -220925,7 +221267,7 @@
     "inUniverseDate": {
       "startYear": -233
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2021",
     "periodical": {
       "publicationKind": "comic"
     },
@@ -221930,7 +222272,7 @@
     "inUniverseDate": {
       "startYear": -230
     },
-    "parentWorkSlug": "the-high-republic-adventures",
+    "parentWorkSlug": "the-high-republic-adventures-2021",
     "periodical": {
       "publicationKind": "comic"
     },
