@@ -1,9 +1,9 @@
 {
-  "canonStatus": "canon",
+  "canonStatus": "non-canon",
   "displayTitle": "Jedi Knight - Mysteries of the Sith",
-  "era": "newRepublic",
   "format": "videoGame",
-  "releaseDate": "2009-09-16T00:00:00.000Z",
+  "legendsEra": "legendsNewRepublic",
+  "releaseDate": "1998-02-16T00:00:00.000Z",
   "releaseDisplayState": "released",
   "releaseStatus": "released",
   "slug": "star-wars-jedi-knight-mysteries-of-the-sith",

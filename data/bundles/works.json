@@ -100194,9 +100194,8 @@
     "title": "LEGO Star Wars Holiday Special"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Lego Star Wars III - The Clone Wars",
-    "era": "fallOfTheJedi",
     "format": "videoGame",
     "releaseDate": "2011-03-22T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -161182,7 +161181,7 @@
     "relatedWorkSlugs": [
       "battlefront-twilight-company"
     ],
-    "releaseDate": "2020-06-11T00:00:00.000Z",
+    "releaseDate": "2015-11-17T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-battlefront",
@@ -161190,11 +161189,10 @@
     "title": "Star Wars Battlefront"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Battlefront (Classic, 2004)",
-    "era": "fallOfTheJedi",
     "format": "videoGame",
-    "releaseDate": "2019-05-01T00:00:00.000Z",
+    "releaseDate": "2004-09-21T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-battlefront-classic-2004",
@@ -164454,9 +164452,8 @@
     "title": "Star Wars: Empire at War: Forces of Corruption"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Empire at War - Gold Pack",
-    "era": "ageOfRebellion",
     "format": "videoGame",
     "releaseDate": "2010-05-25T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -167313,9 +167310,8 @@
     "title": "Star Wars: Galactic Battlegrounds: Clone Campaigns"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Galactic Battlegrounds Saga",
-    "era": "oldRepublic",
     "format": "videoGame",
     "releaseDate": "2016-03-01T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -175509,11 +175505,11 @@
     "title": "Star Wars Jedi Knight II - Jedi Outcast"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Jedi Knight - Jedi Academy",
-    "era": "newRepublic",
     "format": "videoGame",
-    "releaseDate": "2009-09-16T00:00:00.000Z",
+    "legendsEra": "legendsNewRepublic",
+    "releaseDate": "2003-09-16T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-jedi-knight-jedi-academy",
@@ -175521,11 +175517,11 @@
     "title": "Star Wars Jedi Knight - Jedi Academy"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Jedi Knight - Mysteries of the Sith",
-    "era": "newRepublic",
     "format": "videoGame",
-    "releaseDate": "2009-09-16T00:00:00.000Z",
+    "legendsEra": "legendsNewRepublic",
+    "releaseDate": "1998-02-16T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-jedi-knight-mysteries-of-the-sith",
@@ -175953,11 +175949,11 @@
     "title": "Star Wars Knights of the Old Republic"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Knights of the Old Republic II - The Sith Lords",
-    "era": "oldRepublic",
     "format": "videoGame",
-    "releaseDate": "2012-08-23T00:00:00.000Z",
+    "legendsEra": "legendsOldRepublic",
+    "releaseDate": "2004-12-06T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
     "slug": "star-wars-knights-of-the-old-republic-ii-the-sith-lords",
@@ -177562,10 +177558,10 @@
     "title": "Star Wars: Racer Revenge"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Rebel Assault I + II",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2016-03-29T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -178747,10 +178743,10 @@
     "title": "Rogue One (Junior Novel)"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Rogue Squadron 3D",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2016-03-29T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -187231,10 +187227,10 @@
     "title": "Star Wars: The Visual Encyclopedia"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "Tie Fighter Special Edition",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2015-04-28T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -189446,10 +189442,10 @@
     "title": "Star Wars - X-Wing Alliance"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "X-Wing Special Edition",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2015-04-28T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -189458,10 +189454,10 @@
     "title": "Star Wars - X-Wing Special Edition"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "displayTitle": "X-Wing vs Tie Fighter - Balance of Power Campaigns",
-    "era": "ageOfRebellion",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2015-04-28T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
