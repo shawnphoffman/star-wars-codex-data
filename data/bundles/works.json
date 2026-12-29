@@ -570,7 +570,12 @@
         "onsale": "2017-09-01T00:00:00.000Z"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
+    "inUniverseDate": {
+      "endYear": 34,
+      "startYear": -1
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -30512,6 +30517,7 @@
         "onsale": "2020-07-28T00:00:00.000Z"
       }
     ],
+    "era": "multiEra",
     "format": "book",
     "releaseDate": "2020-07-28T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -69089,6 +69095,7 @@
         "onsale": "2023-03-14T00:00:00.000Z"
       }
     ],
+    "era": "newRepublic",
     "format": "book",
     "periodical": {
       "publicationKind": "comic"
@@ -102389,6 +102396,7 @@
         "onsale": "2021-09-07T00:00:00.000Z"
       }
     ],
+    "era": "multiEra",
     "format": "book",
     "releaseDate": "2021-09-07T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -127097,6 +127105,7 @@
         "onsale": "2023-04-25T00:00:00.000Z"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
       "startYear": 4
@@ -146085,7 +146094,12 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Star Wars (2015) Annual",
+    "era": "ageOfRebellion",
     "format": "periodical",
+    "inUniverseDate": {
+      "endYear": 2,
+      "startYear": 0
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -177409,6 +177423,7 @@
         "onsale": "2019-08-06T00:00:00.000Z"
       }
     ],
+    "era": "multiEra",
     "format": "book",
     "releaseDate": "2019-08-06T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -191655,6 +191670,7 @@
         "onsale": "2023-10-17T00:00:00.000Z"
       }
     ],
+    "era": "multiEra",
     "format": "book",
     "releaseDate": "2023-10-17T00:00:00.000Z",
     "releaseDisplayState": "released",
@@ -202566,7 +202582,12 @@
         "onsale": "2016-08-23T00:00:00.000Z"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
+    "inUniverseDate": {
+      "endYear": 34,
+      "startYear": -1
+    },
     "periodical": {
       "publicationKind": "comic"
     },
@@ -232224,6 +232245,7 @@
     "bookType": "other",
     "canonStatus": "canon",
     "displayTitle": "The Mandalorian Magnetic",
+    "era": "newRepublic",
     "format": "book",
     "inUniverseDate": {
       "startYear": 9

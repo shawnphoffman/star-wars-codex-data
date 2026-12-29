@@ -30,7 +30,12 @@
       "onsale": "2016-08-23T00:00:00.000Z"
     }
   ],
+  "era": "ageOfRebellion",
   "format": "book",
+  "inUniverseDate": {
+    "endYear": 34,
+    "startYear": -1
+  },
   "periodical": {
     "publicationKind": "comic"
   },
