@@ -167016,6 +167016,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Fun with Nubs Season 1",
+    "era": "highRepublic",
     "format": "tvSeason",
     "parentWorkSlug": "star-wars-fun-with-nubs",
     "releaseDate": "2024-06-14T00:00:00.000Z",
@@ -167027,6 +167028,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs Loses his Lightsaber",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-14T00:00:00.000Z",
@@ -167039,6 +167041,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "RJ Repairs the Firehawk",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-14T00:00:00.000Z",
@@ -167051,6 +167054,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs Cleans Up",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-14T00:00:00.000Z",
@@ -167063,6 +167067,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "RJ Needs a Tool",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-14T00:00:00.000Z",
@@ -167075,6 +167080,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs Tries to Meditate",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-21T00:00:00.000Z",
@@ -167087,6 +167093,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "RJ Goes for a Swim",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-06-28T00:00:00.000Z",
@@ -167099,6 +167106,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs Gardens",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-07-05T00:00:00.000Z",
@@ -167111,6 +167119,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "RJ Fixes the Speeder",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-07-12T00:00:00.000Z",
@@ -167123,6 +167132,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs and RJ Dance",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-07-19T00:00:00.000Z",
@@ -167135,6 +167145,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Nubs Can’t Stop Sneezing",
+    "era": "highRepublic",
     "format": "tvEpisode",
     "parentWorkSlug": "star-wars-fun-with-nubs-season-1-s01",
     "releaseDate": "2024-07-26T00:00:00.000Z",
@@ -167267,6 +167278,7 @@
   {
     "canonStatus": "canon",
     "displayTitle": "Fun with Nubs Season 2",
+    "era": "highRepublic",
     "format": "tvSeason",
     "parentWorkSlug": "star-wars-fun-with-nubs",
     "releaseDate": "2025-02-01T00:00:00.000Z",
@@ -187905,7 +187917,7 @@
     "title": "Star Wars: Visions - Peach Momoko"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Daniel Khazem",
@@ -246043,7 +246055,7 @@
     "title": "Vision of the Future"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Joe Caramagna",
@@ -246094,7 +246106,7 @@
     "title": "Visions (2022) #1"
   },
   {
-    "canonStatus": "canon",
+    "canonStatus": "non-canon",
     "creators": [
       {
         "name": "Daniel Khazem",
@@ -247374,7 +247386,11 @@
       }
     ],
     "displayTitle": "War Of The Bounty Hunters Alpha: Director’s Cut (2021) #1",
+    "era": "ageOfRebellion",
     "format": "periodicalIssue",
+    "inUniverseDate": {
+      "startYear": 3
+    },
     "periodical": {
       "publicationKind": "comic"
     },

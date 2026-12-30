@@ -23,7 +23,11 @@
     }
   ],
   "displayTitle": "War Of The Bounty Hunters Alpha: Director’s Cut (2021) #1",
+  "era": "ageOfRebellion",
   "format": "periodicalIssue",
+  "inUniverseDate": {
+    "startYear": 3
+  },
   "periodical": {
     "publicationKind": "comic"
   },
