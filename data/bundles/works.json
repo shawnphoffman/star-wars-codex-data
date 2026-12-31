@@ -27633,6 +27633,7 @@
       "endYear": 41,
       "startYear": -5000
     },
+    "legendsEra": "legendsLegacy",
     "releaseDate": "2010-01-26T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -102777,6 +102778,7 @@
         "onsale": "2015-12-18T00:00:00.000Z"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "inUniverseDate": {
       "startYear": 34
@@ -106545,6 +106547,7 @@
       "endYear": 43,
       "startYear": -60
     },
+    "legendsEra": "legendsLegacy",
     "releaseDate": "2008-10-21T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -164458,6 +164461,7 @@
     "canonStatus": "non-canon",
     "displayTitle": "Empire at War: Forces of Corruption",
     "format": "videoGame",
+    "legendsEra": "legendsRebellion",
     "releaseDate": "2006-01-01T00:00:00.000Z",
     "releaseDisplayState": "released",
     "releaseStatus": "released",
@@ -179831,6 +179835,7 @@
         "onsale": "2027-04-20T00:00:00.000Z"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "inUniverseDate": {
       "startYear": 40
@@ -185159,7 +185164,11 @@
         "onsale": "2027-02-23T00:00:00.000Z"
       }
     ],
+    "era": "newRepublic",
     "format": "book",
+    "inUniverseDate": {
+      "startYear": 9
+    },
     "releaseDate": "2027-02-23T00:00:00.000Z",
     "releaseDisplayState": "cancelled",
     "releaseStatus": "cancelled",
@@ -214385,6 +214394,7 @@
         "onsale": "2017-01-17T00:00:00.000Z"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "inUniverseDate": {
       "startYear": 34
@@ -215587,6 +215597,7 @@
         "onsale": "2019-12-17T00:00:00.000Z"
       }
     ],
+    "era": "riseOfTheFirstOrder",
     "format": "book",
     "inUniverseDate": {
       "startYear": 34
@@ -236474,6 +236485,7 @@
         "kind": "print"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "inUniverseDate": {
       "startYear": 4
@@ -241259,6 +241271,7 @@
         "onsale": "2020-09-08T00:00:00.000Z"
       }
     ],
+    "era": "ageOfRebellion",
     "format": "book",
     "releaseDate": "2020-09-08T00:00:00.000Z",
     "releaseDisplayState": "released",
