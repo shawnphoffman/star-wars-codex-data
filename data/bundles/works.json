@@ -243383,7 +243383,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-according-to-the-droids",
     "title": "True Believers: Star Wars: According To The Droids"
   },
@@ -243417,7 +243419,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-according-to-the-droids-2019-1",
     "title": "True Believers: Star Wars: According To The Droids (2019) #1"
   },
@@ -243431,7 +243435,9 @@
     "relatedWorkSlugs": [
       "star-wars-2015"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2016-05-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-covers",
     "title": "True Believers: Star Wars Covers"
   },
@@ -243448,9 +243454,12 @@
     "format": "periodicalIssue",
     "parentWorkSlug": "true-believers-star-wars-covers",
     "periodical": {
+      "pageCount": 23,
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2016-05-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-covers-2016-1",
     "title": "True Believers: Star Wars Covers (2016) #1"
   },
@@ -243464,7 +243473,9 @@
     "relatedWorkSlugs": [
       "darth-vader-2015"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-darth-vader",
     "title": "True Believers: Star Wars: Darth Vader"
   },
@@ -243498,7 +243509,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-darth-vader-2019-1",
     "title": "True Believers: Star Wars: Darth Vader (2019) #1"
   },
@@ -243512,7 +243525,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-death-probe",
     "title": "True Believers: Star Wars: Death Probe"
   },
@@ -243546,7 +243561,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-death-probe-2019-1",
     "title": "True Believers: Star Wars: Death Probe (2019) #1"
   },
@@ -243560,7 +243577,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-hutt-run",
     "title": "True Believers: Star Wars: Hutt Run"
   },
@@ -243594,7 +243613,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-hutt-run-2019-1",
     "title": "True Believers: Star Wars: Hutt Run (2019) #1"
   },
@@ -243608,7 +243629,9 @@
     "relatedWorkSlugs": [
       "star-wars-2015"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-skywalker-strikes",
     "title": "True Believers: Star Wars: Skywalker Strikes"
   },
@@ -243637,7 +243660,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-skywalker-strikes-2019-1",
     "title": "True Believers: Star Wars: Skywalker Strikes (2019) #1"
   },
@@ -243651,7 +243676,9 @@
     "relatedWorkSlugs": [
       "star-wars-2015"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-ashes-of-jedha",
     "title": "True Believers: Star Wars: The Ashes of Jedha"
   },
@@ -243685,7 +243712,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-ashes-of-jedha-2019-1",
     "title": "True Believers: Star Wars: The Ashes of Jedha (2019) #1"
   },
@@ -243699,7 +243728,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-hunter",
     "title": "True Believers: Star Wars: The Hunter"
   },
@@ -243733,7 +243764,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-hunter-2019-1",
     "title": "True Believers: Star Wars: The Hunter (2019) #1"
   },
@@ -243747,7 +243780,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-original-marvel-years",
     "title": "True Believers: Star Wars: The Original Marvel Years"
   },
@@ -243776,7 +243811,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-04-24T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-the-original-marvel-years-2019-107",
     "title": "True Believers: Star Wars: The Original Marvel Years (2019) #107"
   },
@@ -243790,7 +243827,9 @@
     "relatedWorkSlugs": [
       "star-wars-1977"
     ],
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-vader-vs-leia",
     "title": "True Believers: Star Wars: Vader vs. Leia"
   },
@@ -243829,7 +243868,9 @@
     "periodical": {
       "publicationKind": "comic"
     },
-    "releaseDisplayState": "announced",
+    "releaseDate": "2019-12-04T00:00:00.000Z",
+    "releaseDisplayState": "released",
+    "releaseStatus": "released",
     "slug": "true-believers-star-wars-vader-vs-leia-2019-1",
     "title": "True Believers: Star Wars: Vader vs. Leia (2019) #1"
   },

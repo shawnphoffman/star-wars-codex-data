@@ -11,9 +11,12 @@
   "format": "periodicalIssue",
   "parentWorkSlug": "true-believers-star-wars-covers",
   "periodical": {
+    "pageCount": 23,
     "publicationKind": "comic"
   },
-  "releaseDisplayState": "announced",
+  "releaseDate": "2016-05-04T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
   "slug": "true-believers-star-wars-covers-2016-1",
   "title": "True Believers: Star Wars Covers (2016) #1"
 }

@@ -33,7 +33,9 @@
   "periodical": {
     "publicationKind": "comic"
   },
-  "releaseDisplayState": "announced",
+  "releaseDate": "2019-12-04T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
   "slug": "true-believers-star-wars-vader-vs-leia-2019-1",
   "title": "True Believers: Star Wars: Vader vs. Leia (2019) #1"
 }

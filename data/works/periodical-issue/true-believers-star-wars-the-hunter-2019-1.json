@@ -28,7 +28,9 @@
   "periodical": {
     "publicationKind": "comic"
   },
-  "releaseDisplayState": "announced",
+  "releaseDate": "2019-12-04T00:00:00.000Z",
+  "releaseDisplayState": "released",
+  "releaseStatus": "released",
   "slug": "true-believers-star-wars-the-hunter-2019-1",
   "title": "True Believers: Star Wars: The Hunter (2019) #1"
 }
